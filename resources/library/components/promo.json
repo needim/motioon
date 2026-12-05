@@ -1,0 +1,314 @@
+{
+  "schema_version": 9,
+  "name": "Product promo",
+  "formats": [
+    {
+      "id": "9x16",
+      "width": 1080,
+      "height": 1920
+    }
+  ],
+  "variables": [
+    {
+      "id": "product",
+      "name": "Product",
+      "type": "text",
+      "value": "Iced Latte"
+    },
+    {
+      "id": "price",
+      "name": "Price",
+      "type": "text",
+      "value": "$4.90"
+    },
+    {
+      "id": "cta",
+      "name": "Button",
+      "type": "text",
+      "value": "Order now"
+    },
+    {
+      "id": "bg",
+      "name": "Background",
+      "type": "color",
+      "value": "#1d1b2e"
+    },
+    {
+      "id": "accent",
+      "name": "Accent",
+      "type": "color",
+      "value": "#ffb703"
+    }
+  ],
+  "main": "main",
+  "compositions": [
+    {
+      "id": "main",
+      "duration": "5s",
+      "layers": [
+        {
+          "id": "promo-bg",
+          "name": "Background",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              2400,
+              2400
+            ]
+          },
+          "fill": {
+            "var": "bg"
+          },
+          "layout": {
+            "h": "center",
+            "v": "center",
+            "area": "canvas"
+          }
+        },
+        {
+          "id": "promo-glow",
+          "name": "Glow",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              900,
+              900
+            ]
+          },
+          "fill": {
+            "var": "accent"
+          },
+          "layout": {
+            "h": "center",
+            "v": "center",
+            "area": "canvas"
+          },
+          "transform": {
+            "position": [
+              0,
+              -40
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    0.6,
+                    0.6
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "1.2s",
+                  "v": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": 0.18,
+          "effects": [
+            {
+              "type": "blur",
+              "radius": 140
+            }
+          ]
+        },
+        {
+          "id": "promo-product",
+          "name": "Product",
+          "kind": "text",
+          "text": "{{product}}",
+          "size": 120,
+          "font": {
+            "family": "Helvetica Neue",
+            "weight": 800
+          },
+          "layout": {
+            "h": "center",
+            "v": "center",
+            "area": "safe"
+          },
+          "transform": {
+            "position": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    0,
+                    -200
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "0.6s",
+                  "v": [
+                    0,
+                    -260
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": 0,
+                "ease": "easeOutCubic"
+              },
+              {
+                "t": "0.5s",
+                "v": 1
+              }
+            ]
+          },
+          "fills": [
+            "#ffffff"
+          ]
+        },
+        {
+          "id": "promo-price",
+          "name": "Price",
+          "kind": "text",
+          "text": "{{price}}",
+          "size": 230,
+          "font": {
+            "family": "Helvetica Neue",
+            "weight": 900
+          },
+          "start": "0.4s",
+          "layout": {
+            "h": "center",
+            "v": "center",
+            "area": "safe"
+          },
+          "transform": {
+            "position": [
+              0,
+              0
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    0.6,
+                    0.6
+                  ],
+                  "ease": "easeOutBack"
+                },
+                {
+                  "t": "0.45s",
+                  "v": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": 0
+              },
+              {
+                "t": "0.15s",
+                "v": 1
+              }
+            ]
+          },
+          "fills": [
+            {
+              "var": "accent"
+            }
+          ]
+        },
+        {
+          "id": "promo-button",
+          "name": "Button",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              620,
+              150
+            ],
+            "radius": 75
+          },
+          "fill": {
+            "var": "accent"
+          },
+          "start": "1s",
+          "layout": {
+            "h": "center",
+            "v": "center",
+            "area": "safe"
+          },
+          "transform": {
+            "position": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    0,
+                    380
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "0.5s",
+                  "v": [
+                    0,
+                    320
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": 0,
+                "ease": "easeOutCubic"
+              },
+              {
+                "t": "0.4s",
+                "v": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "promo-cta",
+          "name": "Button text",
+          "kind": "text",
+          "text": "{{cta}}",
+          "size": 56,
+          "parent": "promo-button",
+          "font": {
+            "family": "Helvetica Neue",
+            "weight": 700
+          },
+          "start": "1s",
+          "transform": {
+            "position": [
+              310,
+              75
+            ]
+          },
+          "fills": [
+            "#111111"
+          ]
+        }
+      ]
+    }
+  ]
+}

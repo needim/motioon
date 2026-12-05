@@ -1,0 +1,26 @@
+[package]
+name = "motioon-mcp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+motioon-model.workspace = true
+motioon-engine.workspace = true
+motioon-media.workspace = true
+motioon-script.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+image.workspace = true
+rmcp = { version = "3.9", features = ["server", "transport-io", "macros", "transport-streamable-http-server"] }
+schemars = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "io-std", "sync", "net"] }
+tokio-util = "0.7"
+axum = "0.8"
+ulid.workspace = true
+base64.workspace = true
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt", "rt-multi-thread", "macros", "time", "io-util"] }

@@ -1,0 +1,228 @@
+{
+  "schema_version": 9,
+  "name": "Sale",
+  "formats": [
+    {
+      "id": "9x16",
+      "width": 1080,
+      "height": 1920
+    }
+  ],
+  "variables": [
+    {
+      "id": "discount",
+      "name": "Discount",
+      "type": "text",
+      "value": "50% OFF"
+    },
+    {
+      "id": "until",
+      "name": "Until",
+      "type": "text",
+      "value": "This weekend only"
+    },
+    {
+      "id": "bg",
+      "name": "Background",
+      "type": "color",
+      "value": "#ff3864"
+    }
+  ],
+  "main": "main",
+  "compositions": [
+    {
+      "id": "main",
+      "duration": "4s",
+      "layers": [
+        {
+          "id": "sale-bg",
+          "name": "Background",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              2400,
+              2400
+            ]
+          },
+          "fill": {
+            "var": "bg"
+          },
+          "layout": {
+            "h": "center",
+            "v": "center",
+            "area": "canvas"
+          }
+        },
+        {
+          "id": "sale-word",
+          "name": "SALE",
+          "kind": "text",
+          "text": "SALE",
+          "size": 330,
+          "font": {
+            "family": "Helvetica Neue",
+            "weight": 900
+          },
+          "motion_blur": true,
+          "layout": {
+            "h": "center",
+            "v": "center",
+            "area": "safe"
+          },
+          "transform": {
+            "position": [
+              0,
+              -180
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    2.4,
+                    2.4
+                  ],
+                  "ease": "easeOutExpo"
+                },
+                {
+                  "t": "0.5s",
+                  "v": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": 0
+              },
+              {
+                "t": "0.2s",
+                "v": 1
+              }
+            ]
+          },
+          "fills": [
+            "#ffffff"
+          ]
+        },
+        {
+          "id": "sale-discount",
+          "name": "Discount",
+          "kind": "text",
+          "text": "{{discount}}",
+          "size": 150,
+          "font": {
+            "family": "Helvetica Neue",
+            "weight": 900
+          },
+          "start": "0.5s",
+          "layout": {
+            "h": "center",
+            "v": "center",
+            "area": "safe"
+          },
+          "transform": {
+            "position": [
+              0,
+              60
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    0.5,
+                    0.5
+                  ],
+                  "ease": "easeOutBack"
+                },
+                {
+                  "t": "0.4s",
+                  "v": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": 0
+              },
+              {
+                "t": "0.1s",
+                "v": 1
+              }
+            ]
+          },
+          "fills": [
+            "#1a1a1a"
+          ]
+        },
+        {
+          "id": "sale-until",
+          "name": "Until",
+          "kind": "text",
+          "text": "{{until}}",
+          "size": 54,
+          "font": {
+            "family": "Helvetica Neue",
+            "weight": 600
+          },
+          "start": "1s",
+          "layout": {
+            "h": "center",
+            "v": "center",
+            "area": "safe"
+          },
+          "transform": {
+            "position": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    0,
+                    280
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "0.5s",
+                  "v": [
+                    0,
+                    240
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": 0,
+                "ease": "easeOutCubic"
+              },
+              {
+                "t": "0.5s",
+                "v": 1
+              }
+            ]
+          },
+          "fills": [
+            "#ffffff"
+          ]
+        }
+      ]
+    }
+  ]
+}

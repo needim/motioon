@@ -1,0 +1,106 @@
+{
+  "id": "20261113-090000-2",
+  "phase": "done",
+  "started": 1763024400,
+  "finished": 1763025000,
+  "bundle": "/tmp/launch.motioon/productions/20261113-090000-2/edit.motioon",
+  "formats": [
+    {
+      "id": "16x9",
+      "label": "YouTube Video",
+      "width": 1920,
+      "height": 1080,
+      "layout_issues": 0,
+      "layout": "16x9: no issues\n",
+      "overrides": 0,
+      "exported": "/tmp/Launch 16x9.mp4"
+    },
+    {
+      "id": "9x16",
+      "label": "Instagram Story",
+      "width": 1080,
+      "height": 1920,
+      "layout_issues": 2,
+      "layout": "9x16:\n- title: TEXT outside the safe area by 12 px\n",
+      "overrides": 3
+    }
+  ],
+  "agent": {
+    "kind": "Claude",
+    "tool_calls": 42,
+    "failed_calls": [
+      "apply_ops"
+    ],
+    "stop": "EndTurn",
+    "reply": "Done.\n[Motion review]\nLooks good.",
+    "steps": [
+      "write_storyboard",
+      "apply_ops"
+    ],
+    "errors": [
+      "overloaded"
+    ],
+    "retries": 1
+  },
+  "motion_review": {
+    "fingerprint": "0123456789abcdef",
+    "composition": "main",
+    "from": "0s",
+    "to": "4s",
+    "formats": [
+      "16x9",
+      "9x16"
+    ],
+    "findings": [
+      {
+        "kind": "short_text_hold",
+        "format": "9x16",
+        "at": "1.5s",
+        "layers": [
+          "title"
+        ],
+        "detail": "the title is readable for 0.4 s",
+        "reading": {
+          "from": "1.2s",
+          "to": "1.6s",
+          "words": 4,
+          "required_seconds": 1.3333333333333333,
+          "opacity_threshold": 0.8
+        }
+      },
+      {
+        "kind": "jump",
+        "format": "16x9",
+        "at": "2s",
+        "layers": [
+          "logo",
+          "card"
+        ],
+        "detail": "moves 300 px in one frame"
+      }
+    ],
+    "missing": [
+      "a sample at 3s could not be drawn"
+    ],
+    "samples": [
+      "0s",
+      "2s"
+    ],
+    "editorial": [
+      "The pacing is even."
+    ],
+    "mix": [
+      {
+        "format": "16x9",
+        "integrated_lufs": -14.2,
+        "peak_dbfs": -1.0
+      },
+      {
+        "format": "9x16",
+        "integrated_lufs": null,
+        "peak_dbfs": null
+      }
+    ]
+  },
+  "error": "an error"
+}

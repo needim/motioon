@@ -1,0 +1,17 @@
+[package]
+name = "motioon-model"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+sha2 = "0.10"
+# Line diffs for merging a forked skill with the library's newer version (`merge.rs`).
+similar = "2.7"
+thiserror.workspace = true
+# Letters (graphemes) and words of a text, as text animators count them (`text_anim`).
+unicode-segmentation = "1"
+ulid.workspace = true

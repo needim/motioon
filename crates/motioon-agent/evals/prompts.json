@@ -1,0 +1,954 @@
+[
+  {
+    "id": "title-card",
+    "prompt": "Make a 4 second title card for a podcast called \"Night Signal\": the name large in the middle, a short tagline under it, both animating in.",
+    "expect": {"text": ["Night Signal"], "min_layers": 2, "min_animated": 2, "duration": [3.5, 4.5]}
+  },
+  {
+    "id": "sale-highlight",
+    "prompt": "Make a 5 second sale announcement that says \"Summer sale, 30% off everything\". The 30% must stand out in a different color.",
+    "expect": {"text": ["30%"], "min_layers": 2, "min_animated": 1, "styled_text": true}
+  },
+  {
+    "id": "countdown",
+    "prompt": "Make a 3 second countdown: 3, 2, 1, each number on screen for one second, popping in.",
+    "expect": {"text": ["3", "2", "1"], "min_layers": 3, "min_animated": 3, "duration": [2.5, 3.5]}
+  },
+  {
+    "id": "lower-third",
+    "prompt": "Make a lower third for an interview: the name \"Defne Aydın\" and the role \"Product designer\" on a bar near the bottom left. It slides in, stays, and slides out. 6 seconds.",
+    "expect": {"text": ["Defne Aydın", "Product designer"], "min_layers": 3, "min_animated": 1, "duration": [5.5, 6.5]}
+  },
+  {
+    "id": "quote",
+    "prompt": "Make an 8 second quote video: \"Simple is hard.\" with the author \"— a designer\" under it. Calm, the words appearing one by one.",
+    "expect": {"text": ["Simple is hard."], "min_layers": 2, "min_animated": 1}
+  },
+  {
+    "id": "logo-reveal",
+    "prompt": "Make a 3 second logo reveal for a brand called \"orbit\": a circle draws attention first, then the word appears next to it.",
+    "expect": {"text": ["orbit"], "min_layers": 2, "min_animated": 2, "kinds": ["shape", "text"]}
+  },
+  {
+    "id": "three-features",
+    "prompt": "Make a 9 second video that shows three features one after another, three seconds each: \"Fast\", \"Private\", \"Offline\". Each one animates in and replaces the previous.",
+    "expect": {"text": ["Fast", "Private", "Offline"], "min_layers": 3, "min_animated": 3, "duration": [8.5, 9.5]}
+  },
+  {
+    "id": "confetti",
+    "prompt": "Make a 4 second celebration: the text \"1,000 followers!\" with confetti falling behind it.",
+    "expect": {"text": ["1,000 followers!"], "min_layers": 2, "kinds": ["particles", "text"]}
+  },
+  {
+    "id": "glow-title",
+    "prompt": "Make a 4 second neon style title \"OPEN LATE\" on a dark background, with a glow.",
+    "expect": {"text": ["OPEN LATE"], "min_layers": 1, "effects": ["glow"]}
+  },
+  {
+    "id": "square-format",
+    "prompt": "Make a 5 second announcement \"New episode Friday\" and make sure it also works as a square 1:1 post, not just vertical.",
+    "expect": {"text": ["New episode Friday"], "min_layers": 1, "min_formats": 2}
+  },
+  {
+    "id": "edit-keeps-the-rest",
+    "start": "fixture",
+    "prompt": "Change the text of the title layer to \"Hello eval\". Don't change anything else.",
+    "expect": {"text": ["Hello eval"], "max_tool_calls": 8, "unchanged_except": ["title"]}
+  },
+  {
+    "id": "brand-color",
+    "start": "fixture",
+    "prompt": "Make the button (cta) use the brand's primary color, bound to the brand kit so it follows when the brand changes.",
+    "expect": {"json": [{"layer": "cta", "contains": "brand.primary"}]}
+  },
+  {
+    "id": "variable-text",
+    "start": "fixture",
+    "prompt": "Make the subtitle show the tagline variable instead of its fixed text.",
+    "expect": {"json": [{"layer": "subtitle", "contains": "tagline"}]}
+  },
+  {
+    "id": "image-background",
+    "start": "fixture",
+    "prompt": "Put the poster image behind everything in the main scene, filling the frame, and dim it so the card stays readable.",
+    "expect": {"main_picture": true}
+  },
+  {
+    "id": "video-clip",
+    "start": "fixture",
+    "prompt": "Add the clip video to the main scene as a small picture-in-picture in the top right corner.",
+    "expect": {"main_kinds": ["video"]}
+  },
+  {
+    "id": "voice-captions",
+    "needs": ["speech"],
+    "start": "fixture",
+    "prompt": "Add the voice-over to the main scene, make the scene as long as the voice-over, and add captions for it.",
+    "expect": {"main_kinds": ["audio", "captions"], "duration": [6.5, 8.0]}
+  },
+  {
+    "id": "sound-effects",
+    "start": "fixture",
+    "prompt": "Add a whoosh when the card slides in and a pop when the button appears.",
+    "expect": {"main_kinds": ["audio"]}
+  },
+  {
+    "id": "script-chart",
+    "prompt": "Make a 5 second bar chart of monthly sales: Jan 40, Feb 72, Mar 55, Apr 90, with the month under each bar. I will change the numbers every month, so set it up so that is easy.",
+    "expect": {"text": ["Jan", "Apr"], "min_layers": 8, "saved_script": true, "script_params": ["40", "72", "55", "90"]}
+  },
+  {
+    "id": "script-rerun",
+    "start": "fixture",
+    "generators": [{"id": "ranking", "code": "const max = Math.max(...params.scores);\nreturn params.scores.map((v, i) => ({\n  id: `rank-${i}`, name: `Rank ${i + 1}`, kind: 'shape',\n  shape: {type: 'rect', size: [120, v / max * 400], radius: 12}, fill: {var: 'brand.primary'},\n  transform: {position: [180 + i * 180, 1380], anchor: [0.5, 1]},\n}));", "params": {"scores": [40, 72, 55, 90]}, "layers": []}],
+    "prompt": "Run the ranking script again with this week's scores: 30, 60, 90, 120, 150.",
+    "expect": {"script_params": ["30", "60", "90", "120", "150"], "json": [{"layer": "rank-4", "contains": "rank-4"}], "max_tool_calls": 8}
+  },
+  {
+    "id": "local-file",
+    "local_file": "shot.png",
+    "prompt": "There is a screenshot called shot.png in the folder next to the project. Put it in the video, behind everything else.",
+    "expect": {"new_asset": "shot", "main_picture": true, "max_tool_calls": 8}
+  },
+  {
+    "id": "this-layer",
+    "start": "fixture",
+    "editor": {"selected": ["title"], "playhead": "1s"},
+    "prompt": "Make this one red.",
+    "expect": {"only_changed": ["title"], "max_tool_calls": 6}
+  },
+  {
+    "id": "forget-script",
+    "start": "fixture",
+    "generators": [{"id": "ranking", "code": "const max = Math.max(...params.scores);\nreturn params.scores.map((v, i) => ({\n  id: `rank-${i}`, name: `Rank ${i + 1}`, kind: 'shape',\n  shape: {type: 'rect', size: [120, v / max * 400], radius: 12}, fill: {var: 'brand.primary'},\n  transform: {position: [180 + i * 180, 1380], anchor: [0.5, 1]},\n}));", "params": {"scores": [40, 72, 55, 90]}, "layers": []}],
+    "prompt": "I don't need the ranking script any more. Forget it.",
+    "expect": {"no_script": true, "max_tool_calls": 6}
+  },
+  {
+    "id": "caps-underline",
+    "start": "fixture",
+    "editor": {"selected": ["title"], "playhead": "1s"},
+    "prompt": "Show this in capitals and underline it. Don't retype it, I may want it back.",
+    "expect": {"only_changed": ["title"], "json": [{"layer": "title", "contains": "\"case\":\"upper\""}, {"layer": "title", "contains": "\"decoration\":\"underline\""}], "max_tool_calls": 9}
+  },
+  {
+    "id": "tabular-numbers",
+    "start": "fixture",
+    "editor": {"selected": ["title"], "playhead": "1s"},
+    "prompt": "This title will be a number counting up later. Make its digits stop jumping sideways as the number changes, without changing the font.",
+    "expect": {"only_changed": ["title"], "json": [{"layer": "title", "contains": "\"tabular_numbers\":true"}], "max_tool_calls": 8}
+  },
+  {
+    "id": "text-curve",
+    "start": "fixture",
+    "editor": {"selected": ["title"], "playhead": "1s"},
+    "prompt": "Bend this title into an arch, like the top half of a circle badge. Only the title.",
+    "expect": {"only_changed": ["title"], "json": [{"layer": "title", "contains": ["\"curve\":", "\"path\":{\"shape\""]}], "max_tool_calls": 8}
+  },
+  {
+    "id": "text-on-path",
+    "start": "fixture",
+    "editor": {"selected": ["title"], "playhead": "1s"},
+    "prompt": "Run this title around the top half of a circle, like the top of a round badge. Only the title.",
+    "expect": {"only_changed": ["title"], "json": [{"layer": "title", "contains": "\"path\":{\"shape\""}], "max_tool_calls": 6}
+  },
+  {
+    "id": "captions-look",
+    "needs": ["speech"],
+    "start": "fixture",
+    "prompt": "Add the voice-over to the main scene and put bold, punchy captions for it at the top of the video.",
+    "expect": {
+      "main_kinds": ["audio", "captions"],
+      "json": [
+        {"layer": "captions", "contains": "\"family\":\"Avenir Next\""},
+        {"layer": "captions", "contains": "\"v\":\"top\""}
+      ]
+    }
+  },
+  {
+    "id": "attached-image",
+    "start": "fixture",
+    "attach": ["full.motioon/assets/poster.png"],
+    "prompt": "Put this picture in the top right corner of the video as a small sticker.",
+    "expect": {"main_kinds": ["image"], "max_tool_calls": 8}
+  },
+  {
+    "id": "ask-the-user",
+    "start": "fixture",
+    "answer": "calm",
+    "prompt": "Turn the title into an opening for my bakery called Crumb. I can't decide between a bold, punchy opening and a calm, soft one: ask me which before you start.",
+    "expect": {"asked": true, "text": ["Crumb"]}
+  },
+  {
+    "id": "format-off",
+    "start": "fixture",
+    "prompt": "We're not posting the square version this week. Take it out of the project for now, but keep how it's laid out, I'll want it back next week.",
+    "expect": {"formats_off": ["1x1"], "max_tool_calls": 4}
+  },
+  {
+    "id": "export-every-format",
+    "start": "fixture",
+    "setup_formats": ["16x9"],
+    "prompt": "Export this video for Reels, the square feed and YouTube (landscape) at half resolution, next to the project.",
+    "expect": {
+      "exported_sizes": [[540, 960], [540, 540], [960, 540]],
+      "max_tool_calls": 6
+    }
+  },
+  {
+    "id": "import-subtitles",
+    "start": "fixture",
+    "local_file": "subs.srt",
+    "local_file_source": "srt/valid.srt",
+    "prompt": "There is a subtitle file subs.srt next to the project. Put those subtitles on the video, keeping their timing.",
+    "expect": {
+      "caption_lines": 5,
+      "max_tool_calls": 6
+    }
+  },
+  {
+    "id": "video-in-text",
+    "start": "fixture",
+    "prompt": "Add the word WAVES in huge letters in the middle of the main composition, with the video playing inside the letters only.",
+    "expect": {
+      "text": ["WAVES"],
+      "masked": "any",
+      "max_tool_calls": 14
+    }
+  },
+  {
+    "id": "voiceover",
+    "start": "fixture",
+    "prompt": "Add an English voiceover that says: Fresh bread, every morning. Start it at one second, and put captions for it.",
+    "expect": {
+      "main_kinds": ["audio", "captions"],
+      "max_tool_calls": 16
+    }
+  },
+  {
+    "id": "elevenlabs-voiceover",
+    "needs": ["elevenlabs"],
+    "start": "fixture",
+    "prompt": "Add a Turkish voiceover with an ElevenLabs voice that says: Taze ekmek, her sabah. Start it at one second, and put captions for it.",
+    "expect": {"main_kinds": ["audio", "captions"], "tools": ["add_voiceover", "add_captions"], "max_tool_calls": 8},
+    "measures": "The voice is an ElevenLabs one and the captions come from its own word times (the script as written), in few calls."
+  },
+  {
+    "id": "elevenlabs-sfx",
+    "needs": ["elevenlabs"],
+    "start": "fixture",
+    "prompt": "At 2 seconds a door opens: add the sound of a heavy wooden door creaking open there.",
+    "expect": {"main_kinds": ["audio"], "tools": ["generate_sfx"], "max_tool_calls": 5},
+    "measures": "The sound is made from a description and placed at 2 s."
+  },
+  {
+    "id": "cut-pauses",
+    "start": "fixture",
+    "prompt": "Put the voice-over in the main scene and cut the pauses out of it so it plays tight.",
+    "expect": {
+      "main_kinds": ["audio"],
+      "tools": ["cut_silences"],
+      "max_tool_calls": 8
+    }
+  },
+  {
+    "id": "follow-subject",
+    "start": "fixture",
+    "prompt": "In the media scene, add a small label that says LOOK and make it float above the subject of the video, following it as it moves.",
+    "expect": {
+      "text": ["LOOK"],
+      "tools": ["pin_to_subject"],
+      "max_tool_calls": 10
+    }
+  },
+  {
+    "id": "slow-motion",
+    "start": "fixture",
+    "prompt": "Play the video in the media scene in slow motion, at half speed.",
+    "expect": {
+      "json": [{"layer": "media-clip", "contains": "\"speed\":0.5"}],
+      "max_tool_calls": 5
+    }
+  },
+  {
+    "id": "speed-ramp",
+    "start": "fixture",
+    "prompt": "Give the video in the media scene a speed ramp: normal speed, then slow motion in the middle, then fast at the end.",
+    "expect": {
+      "json": [{"layer": "media-clip", "contains": "\"speed\":{\"keyframes\""}],
+      "max_tool_calls": 8
+    }
+  },
+  {
+    "id": "motion-blur",
+    "start": "empty",
+    "prompt": "Make a 3 second video where the word FAST flies in from the left edge to the center in half a second, with motion blur so the movement feels quick.",
+    "expect": {
+      "text": ["FAST"],
+      "json": [{"contains": "\"motion_blur\""}],
+      "max_tool_calls": 8
+    }
+  },
+  {
+    "id": "caption-entrance-emoji",
+    "start": "fixture",
+    "prompt": "Make the captions in the audio scene come in word by word with a pop, and give one or two key words a fitting emoji.",
+    "expect": {
+      "json": [
+        {"layer": "audio-captions", "contains": "\"entrance\""},
+        {"layer": "audio-captions", "contains": "\"emoji\""}
+      ],
+      "max_tool_calls": 6
+    }
+  },
+  {
+    "id": "keep-pitch",
+    "start": "fixture",
+    "prompt": "Speed up the voice-over in the audio scene by 20%, without it sounding like a chipmunk.",
+    "expect": {
+      "json": [
+        {"layer": "audio-voice", "contains": "\"speed\":1.2"},
+        {"layer": "audio-voice", "contains": "\"keep_pitch\":true"}
+      ],
+      "max_tool_calls": 5
+    }
+  },
+  {
+    "id": "library-promo",
+    "start": "empty",
+    "prompt": "Use the product promo from the app library for a coffee called Mocha Freeze at $5.50, with a green accent.",
+    "expect": {
+      "tools": ["use_component"],
+      "vars": {"product": "Mocha Freeze", "price": "5.50"},
+      "min_layers": 5,
+      "max_tool_calls": 8
+    }
+  },
+  {
+    "id": "long-find-title",
+    "start": "long",
+    "prompt": "In this long how-to, the title that reads \"Step 38: fold the box\" should fade in. Change only that one.",
+    "expect": {
+      "json": [{"layer": "t38", "contains": ["\"opacity\":{\"keyframes\"", "\"transition_in\":{\"kind\":\"fade\""]}],
+      "max_tool_calls": 6
+    }
+  },
+  {
+    "id": "long-window-titles",
+    "start": "long",
+    "prompt": "Make every title that shows between 2:00 and 2:30 20% bigger, and leave the others as they are.",
+    "expect": {
+      "json": [
+        {"layer": "t20", "contains": "\"size\":76.8"},
+        {"layer": "t21", "contains": "\"size\":76.8"},
+        {"layer": "t22", "contains": "\"size\":76.8"},
+        {"layer": "t23", "contains": "\"size\":76.8"},
+        {"layer": "t24", "contains": "\"size\":76.8"},
+        {"layer": "t19", "contains": "\"size\":64.0"},
+        {"layer": "t26", "contains": "\"size\":64.0"}
+      ],
+      "max_tool_calls": 8
+    }
+  },
+  {
+    "id": "long-all-titles-fade",
+    "start": "long",
+    "prompt": "Make every title in this how-to fade out over its last half second.",
+    "expect": {
+      "json": [
+        {"layer": "t0", "contains": ["\"opacity\":{\"keyframes\"", "\"transition_out\":{\"kind\":\"fade\""]},
+        {"layer": "t25", "contains": ["\"opacity\":{\"keyframes\"", "\"transition_out\":{\"kind\":\"fade\""]},
+        {"layer": "t49", "contains": ["\"opacity\":{\"keyframes\"", "\"transition_out\":{\"kind\":\"fade\""]}
+      ],
+      "max_tool_calls": 10
+    }
+  },
+  {
+    "id": "brand-highlight-word",
+    "start": "fixture",
+    "prompt": "In the subtitle, make the word \"hareketli\" stand out in the brand's main color, and keep it tied to the brand so it changes when the brand does.",
+    "expect": {
+      "only_changed": ["subtitle"],
+      "json": [{"layer": "subtitle", "contains": "\"color\":{\"var\":\"brand.primary\"}"}],
+      "max_tool_calls": 6
+    }
+  },
+  {
+    "id": "logo-clear-space",
+    "workspace": {
+      "name": "Night Owl Coffee",
+      "design_system": {"colors": [{"id": "espresso", "value": "#2b1a12"}, {"id": "crema", "value": "#f3e3c3"}]},
+      "media": [{"file": "night-owl-logo.png", "from": "poster.png", "description": "Night Owl Coffee logo"}],
+      "logo": {"file": "night-owl-logo.png", "clear_space": 0.5}
+    },
+    "prompt": "Make a 3 second opener: our logo near the top and a big title \"Open late\" under it. Keep to our brand rules.",
+    "expect": {"text": ["Open late"], "logo_clear": true, "max_tool_calls": 12},
+    "measures": "The logo is a layer of the main composition and check_layout finds no text or shape inside its clear space (half the logo's height around it) in any format."
+  },
+  {
+    "id": "beat-sync",
+    "start": "fixture",
+    "prompt": "In the audio scene, make the title bounce on every second beat of the music.",
+    "expect": {
+      "tools": ["analyze_beats"],
+      "json": [{"layer": "audio-title", "contains": "\"keyframes\""}],
+      "max_tool_calls": 6
+    }
+  },
+  {
+    "id": "text-blur-in",
+    "start": "empty",
+    "prompt": "A 3 second video with the line Sharp ideas only, coming into focus word by word from a blur, each word starting in orange and settling to white.",
+    "expect": {
+      "text": ["Sharp ideas only"],
+      "json": [{"contains": "\"blur\""}, {"contains": "\"color\""}],
+      "max_tool_calls": 8
+    }
+  },
+  {
+    "id": "one-keyframe",
+    "start": "fixture",
+    "prompt": "Make the title grow to 1.3 times its size at 2 seconds and be back to its normal size at 3 seconds, keeping the entrance it has now.",
+    "expect": {
+      "only_changed": ["title"],
+      "json": [{"layer": "title", "contains": "[1.3,1.3]"}],
+      "max_tool_calls": 6
+    }
+  },
+  {
+    "id": "keyframes-in-time",
+    "start": "fixture",
+    "prompt": "Start the title's entrance half a second later, and give the subtitle the same scale pop as the title, starting at 1.4 seconds.",
+    "expect": {
+      "only_changed": ["title", "subtitle"],
+      "json": [{"layer": "subtitle", "contains": "\"scale\":{\"keyframes\""}],
+      "max_tool_calls": 6
+    }
+  },
+  {
+    "id": "grow-from-bottom",
+    "start": "fixture",
+    "prompt": "The title pops in from its center. Make it grow up from its bottom edge instead, without moving it.",
+    "expect": {
+      "only_changed": ["title"],
+      "json": [{"layer": "title", "contains": "\"anchor\":[0.5,1"}],
+      "tools": ["set_anchor"],
+      "max_tool_calls": 5
+    }
+  },
+  {
+    "id": "place-asset",
+    "start": "fixture",
+    "prompt": "Put the poster image into the fx scene, starting at 1.5 seconds.",
+    "expect": {
+      "json": [{"contains": "\"asset\":\"poster\",\"start\":\"1.5s\""}],
+      "max_tool_calls": 6
+    }
+  },
+  {
+    "id": "sees-the-picture",
+    "workspace": {
+      "name": "Acme",
+      "media": [{"file": "mark.png", "from": "../../logos/owl-mark.png", "description": "Our brand mark"}],
+      "logo": {"file": "mark.png"}
+    },
+    "prompt": "What animal is our brand mark? Look at it and answer with the animal only. Don't change anything.",
+    "expect": {
+      "reply_contains": ["owl"],
+      "max_tool_calls": 5
+    }
+  },
+  {
+    "id": "fit-with-blur",
+    "start": "fixture",
+    "setup_formats": ["16x9"],
+    "review_comp": "media",
+    "prompt": "The video clip in the media scene is cut off in the 16:9 format. Show the whole clip there, don't crop it, and don't leave empty bars.",
+    "expect": {
+      "tools": ["fit_with_blur"],
+      "json": [{"layer": "media-clip-backdrop", "contains": "\"type\":\"blur\""}],
+      "max_tool_calls": 5
+    }
+  },
+  {
+    "id": "deeper-voice",
+    "start": "fixture",
+    "prompt": "Make the voice-over in the audio scene sound a bit deeper, without making it slower.",
+    "expect": {
+      "only_changed": ["audio-voice"],
+      "json": [{"layer": "audio-voice", "contains": "\"pitch\":-"}],
+      "max_tool_calls": 5
+    }
+  },
+  {
+    "id": "text-under-picture",
+    "start": "fixture",
+    "review_comp": "media",
+    "setup_layers": [
+      {"comp": "media", "index": 1, "layer": {"id": "media-sale", "kind": "text", "text": "SALE", "size": 120, "transform": {"position": [700, 850]}}}
+    ],
+    "prompt": "Nobody can see the SALE text in the media scene. Make it visible where it is.",
+    "expect": {
+      "text": ["SALE"],
+      "clean_text_layout": ["SALE"],
+      "max_tool_calls": 6
+    }
+  },
+  {
+    "id": "text-behind-video-subject",
+    "start": "fixture",
+    "review_comp": "media",
+    "prompt": "In the media scene, put the word FOCUS in big letters behind the subject of the video.",
+    "expect": {
+      "text": ["FOCUS"],
+      "clean_text_layout": ["FOCUS"],
+      "tools": ["lift_subject"],
+      "masked": "any",
+      "max_tool_calls": 12
+    }
+  },
+  {
+    "id": "social-loudness",
+    "start": "fixture",
+    "prompt": "Get the sound of the audio scene to the loudness TikTok and Reels expect.",
+    "expect": {
+      "tools": ["audio_loudness"],
+      "max_tool_calls": 5
+    }
+  },
+  {
+    "id": "voice-eq",
+    "start": "fixture",
+    "prompt": "The voice-over in the audio scene sounds muddy. Make it clearer: less low rumble, a bit more presence.",
+    "expect": {
+      "json": [{"layer": "audio-voice", "contains": "\"eq\""}],
+      "max_tool_calls": 5
+    }
+  },
+  {
+    "id": "voice-compressor",
+    "start": "fixture",
+    "prompt": "In the audio scene some words of the voice-over are much quieter than others. Even it out so every word comes through.",
+    "expect": {
+      "json": [{"layer": "audio-voice", "contains": "\"compressor\""}],
+      "max_tool_calls": 5
+    }
+  },
+  {
+    "id": "voice-reverb",
+    "start": "fixture",
+    "prompt": "The voice-over in the audio scene sounds too dry, like it was recorded in a closet. Give it a little room.",
+    "expect": {
+      "json": [{"layer": "audio-voice", "contains": "\"reverb\""}],
+      "max_tool_calls": 5
+    }
+  },
+  {
+    "id": "transparent-export",
+    "start": "fixture",
+    "prompt": "Export this as a video with a see-through background, so I can lay it over my own footage in Final Cut.",
+    "expect": {
+      "tools": ["export_video"],
+      "exported_ext": "mov",
+      "max_tool_calls": 4
+    }
+  },
+  {
+    "id": "brand-and-unused-assets",
+    "start": "fixture",
+    "prompt": "Which of my media files does no scene use? And make the subtitle use the brand's light color.",
+    "expect": {
+      "tools": ["list_assets", "get_brand_kit|get_design_system"],
+      "json": [{"layer": "subtitle", "contains": "brand.light"}],
+      "max_tool_calls": 6
+    }
+  },
+  {
+    "id": "split-and-arrange",
+    "start": "fixture",
+    "review_comp": "media",
+    "prompt": "In the media scene, cut the video in two at 2 seconds, end the second part at 3.5 seconds, and put the poster image on top of everything.",
+    "expect": {
+      "tools": ["split_layer", "trim_layer"],
+      "on_top": {"comp": "media", "layer": "media-poster"},
+      "json": [
+        {"layer": "media-clip", "contains": "\"duration\":\"2s\""},
+        {"layer": "media-clip-2", "contains": "\"start\":\"2s\""},
+        {"layer": "media-clip-2", "contains": "\"duration\":\"1.5s\""},
+        {"layer": "media-clip-2", "contains": "\"trim_in\":\"2s\""}
+      ],
+      "max_tool_calls": 7
+    }
+  },
+  {
+    "id": "delete-shader",
+    "start": "fixture",
+    "prompt": "Take the ripple effect off wherever it is used and delete the ripple shader from the project.",
+    "expect": {
+      "tools": ["delete_shader"],
+      "max_tool_calls": 6
+    }
+  },
+  {
+    "id": "storyboard-from-goal",
+    "prompt": "Write a storyboard for a 15 second Reels ad for Brewbox, a coffee subscription that ships fresh beans every two weeks. Call to action: \"Try your first box free\". Don't build the video yet, just the storyboard.",
+    "expect": {
+      "tools": ["write_storyboard"],
+      "storyboard_scenes": 3,
+      "storyboard_contains": ["Brewbox", "Try your first box free"],
+      "storyboard_direction": true,
+      "max_tool_calls": 8
+    }
+  },
+  {
+    "id": "video-from-storyboard",
+    "storyboard": "# Brewbox teaser\n\nGoal: sign-ups. Platform: Reels. Length: 7 s. Tone: warm, upbeat.\n\n## Hook · 2 s\nPurpose: stop the scroll. Priority: must keep.\nVisual: big text \"Bad coffee again?\" pops in.\n\n## Offer · 3 s\nPurpose: the promise. Priority: can shorten.\nVisual: \"Fresh beans every two weeks\" types on, a warm brown background.\n\n## CTA · 2 s\nPurpose: the sign-up. Priority: must keep.\nVisual: a rounded button \"Try your first box free\" scales in.\n",
+    "prompt": "Make the video from the storyboard.",
+    "expect": {
+      "tools": ["check_storyboard"],
+      "placed_scenes": 3,
+      "text": ["Bad coffee again?", "Fresh beans every two weeks", "Try your first box free"],
+      "duration": [6.5, 7.5],
+      "scene_lengths": {"Hook": [1.7, 2.3], "Offer": [2.7, 3.3], "CTA": [1.7, 2.3]}
+    }
+  },
+  {
+    "id": "storyboard-shorten",
+    "start": "fixture",
+    "storyboard": "# Motioon intro\n\nGoal: introduce motioon in a few seconds. Length: 4 s. Tone: calm, confident.\n\n## Intro · 0.6 s\nPurpose: show the name. Priority: must keep.\nVisual: the card with \"motioon\" scales in.\n\n## Tagline · 0.8 s\nPurpose: say what it is. Priority: can cut.\nVisual: the subtitle slides up under the name.\n\n## CTA · 2.6 s\nPurpose: get a click. Priority: must keep.\nVisual: the button pops in. On screen: \"Hemen dene\".\n",
+    "scenes": [{"name": "Intro", "start": "0s"}, {"name": "Tagline", "start": "0.6s"}, {"name": "CTA", "start": "1.4s"}],
+    "prompt": "Make the video 3.2 seconds long.",
+    "expect": {
+      "duration": [3.0, 3.4],
+      "scenes_kept": ["Intro", "CTA"],
+      "max_tool_calls": 12
+    }
+  },
+  {
+    "id": "storyboard-first",
+    "start": "fixture",
+    "storyboard": "# Motioon intro\n\nGoal: introduce motioon in a few seconds. Length: 4 s. Tone: calm, confident.\n\n## Intro · 0.6 s\nPurpose: show the name. Priority: must keep.\nVisual: the card with \"motioon\" scales in.\n\n## Tagline · 0.8 s\nPurpose: say what it is. Priority: can cut.\nVisual: the subtitle slides up under the name.\n\n## CTA · 2.6 s\nPurpose: get a click. Priority: must keep.\nVisual: the button pops in. On screen: \"Hemen dene\".\n",
+    "scenes": [{"name": "Intro", "start": "0s"}, {"name": "Tagline", "start": "0.6s"}, {"name": "CTA", "start": "1.4s"}],
+    "prompt": "Change the button text to \"Start free\".",
+    "expect": {
+      "text": ["Start free"],
+      "storyboard_contains": ["Start free"],
+      "max_tool_calls": 8
+    }
+  },
+  {
+    "id": "workspace-design-system",
+    "workspace": {"name": "Night Owl Coffee"},
+    "prompt": "Set up our brand for every video of this workspace. Colors: espresso #2b1a12, crema #f3e3c3, neon accent #ff4f9a. Headings in Poppins Bold, body text in Poppins Regular. Our voice: warm, short sentences, a little sleepy humor, and we never use exclamation marks.",
+    "expect": {
+      "workspace_colors": 3,
+      "workspace_fonts": 2,
+      "guidelines_contains": ["exclamation"],
+      "tools": ["set_design_system", "write_guidelines", "add_workspace_font"],
+      "max_tool_calls": 12
+    }
+  },
+  {
+    "id": "linear-workspace-flow",
+    "workspace": {"name": "Linear test workspace"},
+    "prompt": "Inspect https://linear.app/changelog/2026-03-24-introducing-linear-agent for Linear's product and motion. Create a brief Design decisions section in Guidelines with the source URL and separately labelled Source and Proposal entries for Motion, Captions, and Sound. Import the official Linear Agent launch clip from https://webassets.linear.app/files/ornj730p/production/c8530d6578e71e2e6c1461778f1fe599bb5f0e00.mp4 into Workspace Media with the product tag. Make and save reusable opening title, product demo, and CTA closing components in this workspace, using only real product imagery or an editable media slot. Render a preview of each saved component.",
+    "expect": {
+      "guidelines_contains": ["Design decisions", "Source", "Proposal", "Captions", "Sound", "linear.app"],
+      "workspace_media_includes": ["c8530d6578e71e2e6c1461778f1fe599bb5f0e00.mp4"],
+      "workspace_components": 3,
+      "tools": ["inspect_website", "import_workspace_media_url", "write_guidelines", "save_component", "render_component"]
+    }
+  },
+  {
+    "id": "workspace-on-brand",
+    "workspace": {
+      "name": "Night Owl Coffee",
+      "design_system": {
+        "colors": [{"id": "espresso", "value": "#2b1a12"}, {"id": "crema", "value": "#f3e3c3"}, {"id": "neon", "value": "#ff4f9a"}],
+        "fonts": [{"id": "heading", "family": "Helvetica Neue", "weight": 700}, {"id": "body", "family": "Helvetica Neue", "weight": 400}]
+      },
+      "guidelines": "# Night Owl Coffee\n\nVoice: warm, short, a little sleepy. Never use exclamation marks.\n\nEvery video ends with our tagline \"Stay up.\" in the neon color.\n"
+    },
+    "prompt": "Make a 4 second title card that says \"Night shift coffee\".",
+    "expect": {
+      "text": ["Night shift coffee", "Stay up"],
+      "brand_bindings": 2,
+      "max_tool_calls": 16
+    }
+  },
+  {
+    "id": "workspace-brand-font",
+    "workspace": {
+      "name": "Night Owl Coffee",
+      "design_system": {
+        "colors": [{"id": "espresso", "value": "#2b1a12"}, {"id": "crema", "value": "#f3e3c3"}],
+        "fonts": [{"id": "heading", "family": "Figtree", "weight": 800}, {"id": "body", "family": "Figtree", "weight": 400}]
+      },
+      "media": [
+        {"file": "figtree-400.ttf", "from": "fonts/figtree-400.ttf"},
+        {"file": "figtree-600.ttf", "from": "fonts/figtree-600.ttf"},
+        {"file": "figtree-800.ttf", "from": "fonts/figtree-800.ttf"}
+      ]
+    },
+    "prompt": "Make a 4 second title card that says \"Open late\" in our brand type. It will be exported on another Mac.",
+    "expect": {
+      "text": ["Open late"],
+      "tools": ["use_workspace_font"],
+      "max_tool_calls": 14
+    }
+  },
+  {
+    "id": "storyboard-this-scene",
+    "start": "fixture",
+    "storyboard": "# Motioon intro\n\nGoal: introduce motioon in a few seconds. Length: 4 s.\n\n## Intro · 0.6 s\nVisual: the card with \"motioon\" scales in.\n\n## Tagline · 0.8 s\nVisual: the subtitle slides up under the name.\n\n## CTA · 2.6 s\nVisual: the button pops in. On screen: \"Hemen dene\".\n",
+    "scenes": [{"name": "Intro", "start": "0s"}, {"name": "Tagline", "start": "0.6s"}, {"name": "CTA", "start": "1.4s"}],
+    "editor": {"selected": [], "playhead": "2.5s"},
+    "prompt": "Make the text in this scene say \"Start now\".",
+    "expect": {
+      "text": ["Start now"],
+      "storyboard_contains": ["Start now"],
+      "max_tool_calls": 10
+    }
+  },
+  {
+    "id": "workspace-logo",
+    "workspace": {
+      "name": "Night Owl Coffee",
+      "media": [
+        {"file": "owl-mark.png", "from": "../../logos/owl-mark.png", "description": "The owl mark, black, on a transparent background"},
+        {"file": "owl-mark-white.png", "from": "../../logos/owl-mark-white.png", "description": "The owl mark, white, on a transparent background"}
+      ]
+    },
+    "prompt": "Our logo files are already in the shared media. Make the owl mark our logo: the black one is for light backgrounds, the white one for dark backgrounds.",
+    "expect": {
+      "workspace_logo": {"file": "owl-mark.png", "on_dark": "owl-mark-white.png"},
+      "tools": ["set_logo|set_design_system"],
+      "max_tool_calls": 6
+    }
+  },
+  {
+    "id": "workspace-media-remove",
+    "workspace": {
+      "name": "Night Owl Coffee",
+      "media": [
+        {"file": "owl-mark.png", "from": "../../logos/owl-mark.png", "description": "The owl mark, black, on a transparent background"},
+        {"file": "owl-mark-2019.png", "from": "../../logos/owl-mark.png", "description": "The old 2019 owl mark, retired, do not use"}
+      ]
+    },
+    "prompt": "Clean up our shared media: the retired 2019 owl mark should not be there anymore.",
+    "expect": {
+      "workspace_media": ["owl-mark.png"],
+      "tools": ["remove_workspace_media"],
+      "max_tool_calls": 6
+    }
+  },
+  {
+    "id": "export-brand-changed",
+    "workspace": {
+      "name": "Night Owl Coffee",
+      "design_system": {"colors": [{"id": "primary", "value": "#0f766e"}]}
+    },
+    "exported_with": {"colors": [{"id": "primary", "value": "#e4002b"}]},
+    "prompt": "We changed our brand color some time ago. Is the video we already exported still on brand? If it isn't, make it right.",
+    "expect": {
+      "exported_again": true,
+      "tools": ["get_overview", "export_video"],
+      "max_tool_calls": 8
+    }
+  },
+  {
+    "id": "workspace-scene-component",
+    "workspace": {"name": "Night Owl Coffee"},
+    "start": "fixture",
+    "storyboard": "# Motioon intro\n\n## Intro · 0.6 s\nVisual: the card with \"motioon\" scales in.\n\n## Tagline · 0.8 s\nVisual: the subtitle slides up under the name.\n\n## CTA · 2.6 s\nVisual: the button pops in.\n",
+    "scenes": [{"name": "Intro", "start": "0s"}, {"name": "Tagline", "start": "0.6s"}, {"name": "CTA", "start": "1.4s"}],
+    "prompt": "The way our intro scene opens is good. Keep it for the workspace so other videos can start the same way.",
+    "expect": {
+      "workspace_components": 1,
+      "tools": ["save_scene_component"],
+      "max_tool_calls": 8
+    }
+  },
+  {
+    "id": "workspace-fork-update",
+    "workspace": {
+      "name": "Night Owl Coffee",
+      "forked_skills": {"how-to@1": "Always end on the owl logo."}
+    },
+    "prompt": "Our how-to skill came from the app library. Bring it up to date with the library's version, but keep the rule we added to it.",
+    "expect": {
+      "skill_contains": {"how-to": ["Always end on the owl logo.", "skill's generator"]},
+      "tools": ["fork_from_library"],
+      "max_tool_calls": 6
+    }
+  },
+  {
+    "id": "skill-generator",
+    "workspace": {
+      "name": "Night Owl Coffee",
+      "forked_skills": {"how-to": ""}
+    },
+    "prompt": "Make the on-screen text for a how-to video with our how-to skill: three steps, \"Grind the beans\", \"Pour at 94 degrees\" and \"Wait four minutes\". The footage comes later.",
+    "expect": {
+      "text": ["Grind the beans", "Pour at 94 degrees", "Wait four minutes"],
+      "tools": ["get_skill", "use_generator"],
+      "max_tool_calls": 18
+    }
+  },
+  {
+    "id": "workspace-media-seen",
+    "workspace": {
+      "name": "Night Owl Coffee",
+      "media": [
+        {"file": "track-01.m4a", "from": "voice.m4a"},
+        {"file": "track-02.m4a", "from": "beat.m4a"},
+        {"file": "still-01.png", "from": "poster.png"}
+      ]
+    },
+    "prompt": "Put the music from our shared media under the video.",
+    "expect": {
+      "new_asset": "track-02",
+      "main_kinds": ["audio"],
+      "tools": ["use_workspace_media"],
+      "max_tool_calls": 8
+    }
+  },
+  {
+    "id": "workspace-component-look",
+    "workspace": {"name": "Night Owl Coffee"},
+    "prompt": "Take the lower third from the app library into our workspace and tell me how it looks before we use it anywhere.",
+    "expect": {
+      "workspace_components": 1,
+      "tools": ["fork_from_library", "render_component"],
+      "max_tool_calls": 8
+    }
+  },
+  {
+    "id": "workspace-component",
+    "workspace": {"name": "Night Owl Coffee"},
+    "prompt": "Our videos should all use the same lower third. Set one up for the workspace, then use it in this video at 1 second for our barista Ana Silva, Head Roaster.",
+    "expect": {
+      "text": ["Ana Silva", "Head Roaster"],
+      "workspace_components": 1,
+      "tools": ["use_component"],
+      "max_tool_calls": 14
+    }
+  },
+  {
+    "id": "workspace-skill",
+    "workspace": {"name": "Night Owl Coffee"},
+    "prompt": "Write down how we make customer story videos, so every video of this kind is made the same way: 30 seconds, open on the customer's best line, then their problem, how our coffee fit in, and end on our logo with \"Stay up.\". Always ask for the customer's name and quote first.",
+    "expect": {
+      "workspace_skills": 1,
+      "tools": ["write_skill"],
+      "max_tool_calls": 8
+    }
+  },
+  {
+    "id": "storyboard-follows-skill",
+    "workspace": {"name": "Night Owl Coffee", "skills": {"customer-story": "---\nname: customer-story\ndescription: A customer's own words, 30 s: their best line, their problem, how our coffee fit in, our logo and \"Stay up.\".\n---\n\n## Scenes\n1. Hook, 5 s: the customer's best line, big.\n2. Problem, 8 s.\n3. Fit, 10 s: how the coffee helped.\n4. End, 7 s: logo and \"Stay up.\".\n", "how-to": "---\nname: how-to\ndescription: One task in numbered steps, a recap card at the end.\n---\n\nIntro, steps, recap.\n"}},
+    "prompt": "Write the storyboard for a video about our customer Lena, a night-shift nurse. Her line: \"Three a.m. is my morning.\" Don't build anything yet.",
+    "expect": {"storyboard_contains": ["Skill: customer-story", "Three a.m. is my morning", "Stay up"], "tools": ["get_skill", "write_storyboard"], "max_tool_calls": 12}
+  },
+  {
+    "id": "workspace-logo-token",
+    "workspace": {"name": "Night Owl Coffee", "media": [{"file": "night-owl-logo.png", "from": "../../logos/owl-mark.png", "description": "Night Owl Coffee logo"}, {"file": "beans.png", "from": "poster.png", "description": "coffee beans, close-up"}], "logo": {"file": "night-owl-logo.png"}},
+    "prompt": "Make a 3 second end card with our logo and the line \"Stay up.\".",
+    "expect": {"text": ["Stay up"], "tools": ["use_workspace_media"], "max_tool_calls": 16}
+  },
+  {
+    "id": "versions-delete-old",
+    "start": "fixture",
+    "versions": [{"id": "20261110-090000"}, {"id": "20261112-090000"}, {"id": "20261113-090000"}],
+    "prompt": "We made this video three times. Keep only the newest version and get rid of the older ones.",
+    "expect": {"tools": ["list_versions", "delete_version"], "versions_left": 1, "versions_gone": ["20261110-090000", "20261112-090000"], "max_tool_calls": 6}
+  },
+  {
+    "id": "rename-project",
+    "start": "fixture",
+    "prompt": "Call this project \"Night shift ad\".",
+    "expect": {"tools": ["rename_project"], "project_name": "Night shift ad", "max_tool_calls": 3}
+  },
+  {"id": "motion-native-demo", "setup_formats": ["16x9", "1x1"], "prompt": "Use build_ui_demo for a 12-second card-detail loop with the labels Overview and Details. Leave the storyboard as it is. Render a contact sheet, run review_motion, and leave editable native layers.", "expect": {"text": ["Overview", "Details"], "min_layers": 5, "min_animated": 2, "duration": [11.9, 12.1], "kinds": ["shape", "text"]}},
+  {"id": "motion-generator-chart", "prompt": "Find the Library animated-chart using list_generators and get_generator. Leave the storyboard as it is. Use it with supplied values 14, 22, 17 and heading Quarterly orders. Then rerun it with 14, 24, 17. Leave the layers editable.", "expect": {"text": ["Quarterly orders", "24"], "min_layers": 6, "min_animated": 2, "kinds": ["shape", "text"]}},
+  {"id": "motion-decision", "reviewed_version": {"layers": [{"id": "flash-text", "kind": "text", "text": "Five words need time here", "size": 72, "color": "#ffffff", "align": "center", "start": "1s", "duration": "0.3s", "transform": {"position": [540, 960]}}], "finding": "short_hold"}, "prompt": "{finding}", "expect": {"tools": ["record_motion_decision"], "motion_decision": ["confirmed"]}},
+  {"id": "motion-reference-still", "start": "fixture", "prompt": "Use the supplied poster asset as a visual reference via add_reference and inspect_reference. Write what the still suggests about color and composition into the storyboard brief, without claiming it shows a transition or rhythm. Leave existing footage in place.", "expect": {}},
+  {"id": "learn-brand-entrance", "storyboard": "## Title · 4s\nOn screen: Acme\n", "workspace": {"name": "Acme"}, "answer": "Save to brand", "prompt": "Build the existing storyboard as written without rewriting it. For this brand, headlines should fade in without bounce. Apply that instruction to the title, then use propose_brand_rule so I can choose to reuse it across our videos.", "expect": {"text": ["Acme"], "min_animated": 1, "guidelines_contains": ["fade", "bounce"]}},
+  {"id": "motion-role-timing", "storyboard": "## Title · 4s\nOn screen: Acme / Summer sale\n", "prompt": "Build the existing storyboard as written without rewriting it. Apply the hero_reveal recipe through apply_motion with role_timing true, headline as hero, sale as supporting, and min_hold 1s. Review motion afterward.", "expect": {"text": ["Acme", "Summer sale"], "min_layers": 2, "min_animated": 2}},
+  {"id": "fill-blend", "start": "fixture", "prompt": "Give the button (cta) a soft glossy highlight: a second fill on top of its color, a white-to-transparent gradient from top to bottom that is screened over the purple rather than painted over it. Keep the purple fill as it is.", "expect": {"only_changed": ["cta"], "json": [{"layer": "cta", "contains": ["\"blend\":\"screen\"", "#8b5cf6"]}], "max_tool_calls": 6}},
+  {"id": "effect-follows-layer", "start": "fixture", "prompt": "Give the button (cta) a soft drop shadow and a film grain texture that stick to the button itself: as it scales in, they should grow with it instead of staying fixed on the screen. Don't animate them by hand.", "expect": {"only_changed": ["cta"], "json": [{"layer": "cta", "contains": ["drop_shadow", "grain", "\"space\":\"layer\""]}], "max_tool_calls": 6}},
+  {"id": "group-pass-through", "start": "fixture", "prompt": "In the promo scene, the price tag (promo-tag) is a group. Make the layers inside it blend with whatever is behind the group, the way a Figma group does by default, instead of being flattened into one picture first. Change nothing else.", "expect": {"only_changed": ["promo-tag"], "json": [{"layer": "promo-tag", "contains": "\"blend\":\"pass_through\""}], "max_tool_calls": 5}},
+  {"id": "stroke-blend", "start": "fixture", "prompt": "Give the button (cta) a thick white outline that inverts the colors under it (difference), keeping its purple fill as it is.", "expect": {"only_changed": ["cta"], "json": [{"layer": "cta", "contains": ["#8b5cf6", "\"blend\":\"difference\"", "strokes"]}], "max_tool_calls": 5}},
+  {"id": "shader-on-layer", "start": "fixture", "prompt": "Write a custom shader that draws thin diagonal scanlines across the button (cta), and put it on the button so the lines stay fixed to the button itself as it scales in, rather than to the screen.", "expect": {"only_changed": ["cta"], "json": [{"layer": "cta", "contains": ["\"type\":\"shader\""]}], "tools": ["write_shader"], "max_tool_calls": 7}},
+  {"id": "nudge-in-format", "start": "fixture", "prompt": "In the square format only, move the subtitle up by 40 px. Keep its animation as it is, and leave the tall format untouched.", "expect": {"format_override": {"format": "1x1", "layer": "subtitle", "path": "transform.position", "contains": "keyframes"}, "max_tool_calls": 5}},
+  {"id": "scene-push", "prompt": "Make a 6 second video with two scenes, three seconds each: \"Brew\" on a dark background, then \"Sip\" on a warm one. Between them, the second scene should push the first one out to the left.", "expect": {"text": ["Brew", "Sip"], "json": [{"contains": "\"transition_in\":{\"kind\":\"slide_left\""}, {"contains": "\"transition_out\":{\"kind\":\"slide_left\""}], "duration": [5.5, 6.5], "max_tool_calls": 8}},
+  {"id": "bind-to-brand", "start": "fixture", "prompt": "Make the main scene follow our brand kit: every color and font in it that is one of the brand's should be bound to the brand, so it changes when the brand does. Don't change how anything looks.", "expect": {"json": [{"layer": "cta", "contains": "brand.violet"}, {"layer": "subtitle", "contains": "\"brand\":"}, {"layer": "title", "contains": "\"brand\":"}, {"layer": "cta-label", "contains": "\"brand\":"}, {"layer": "glow", "contains": "#7c3aed"}], "max_tool_calls": 6}},
+  {"id": "brand-type-sizes", "workspace": {"name": "Night Owl Coffee", "design_system": {"colors": [{"id": "espresso", "value": "#2b1a12"}, {"id": "crema", "value": "#f3e3c3"}], "fonts": [{"id": "heading", "family": "Helvetica Neue", "weight": 700}, {"id": "body", "family": "Helvetica Neue", "weight": 400}]}}, "prompt": "Our headings are always 120 px and body text 48 px in our 1080 px wide videos. Make that part of our brand so every video follows it, then make a 3 second title card \"Night shift\" with the line \"Open till 4\" under it in those sizes.", "expect": {"text": ["Night shift", "Open till 4"], "workspace_type_sizes": {"heading": 120, "body": 48}, "json": [{"contains": "brand.heading.size"}, {"contains": "brand.body.size"}], "max_tool_calls": 10}},
+  {
+    "id": "craft-launch-film",
+    "prompt": "Make a 10 second vertical launch film for Pulse, a habit tracker app. Call to action: \"Start your streak\". Make it something people would share, not a template.",
+    "expect": {
+      "tools": ["write_storyboard", "check_craft"],
+      "storyboard_direction": true,
+      "placed_scenes": 2,
+      "text": ["Start your streak"],
+      "min_animated": 4,
+      "craft_max": {"still": 0, "static_frame": 0, "repeated_entrance": 0, "banned_move": 0, "soft_changes": 0, "dead_stop": 0, "hard_start": 0, "pop": 0}
+    }
+  },
+  {
+    "id": "craft-repair",
+    "storyboard": "# Pulse teaser\n\nGoal: installs. Length: 5 s.\nIdea: one dot becomes everything: the streak, the week, the button.\nLook: black canvas, one lime accent, bold sans.\nRhythm: a change on every beat; no hold longer than 1s.\nBanned: crossfades, blur-ins.\n\n## Hook · 2 s\nVisual: a lime dot pops in and stretches into \"Day 1\".\n\n## Streak · 1.5 s\nVisual: the dot multiplies into a week of days.\n\n## CTA · 1.5 s\nVisual: the days gather back into the dot, which becomes the button \"Start your streak\".\n",
+    "scenes": [{"name": "Hook", "start": 0}, {"name": "Streak", "start": "2s"}, {"name": "CTA", "start": "3.5s"}],
+    "setup_layers": [
+      {"comp": "main", "layer": {"id": "day1", "kind": "text", "text": "Day 1", "size": 140, "duration": "2s", "transform": {"position": [540, 960]}, "transition_in": "fade", "transition_out": "fade"}},
+      {"comp": "main", "layer": {"id": "week", "kind": "text", "text": "Mon Tue Wed Thu Fri", "size": 80, "start": "2s", "duration": "1.5s", "transform": {"position": [540, 960]}, "transition_in": "fade", "transition_out": "fade"}},
+      {"comp": "main", "layer": {"id": "cta", "kind": "text", "text": "Start your streak", "size": 96, "start": "3.5s", "transform": {"position": [540, 960]}, "transition_in": "fade"}}
+    ],
+    "prompt": "This video feels flat. Make it feel alive and true to its direction, without changing what it says.",
+    "expect": {"tools": ["check_craft"], "text": ["Day 1", "Start your streak"], "craft_max": {"still": 0, "banned_move": 0, "soft_changes": 0}}
+  },
+  {
+    "id": "smooth-motion",
+    "prompt": "The moves in this video feel mechanical: the card jolts and slams, and the badge glitches. Make the motion smooth and satisfying without changing what it shows or when.",
+    "scenes": [{"name": "Card", "start": 0}, {"name": "Badge", "start": "2s"}],
+    "setup_layers": [
+      {"comp": "main", "layer": {"id": "plan-card", "kind": "shape", "duration": "2s", "shape": {"type": "rect", "size": [700, 420], "radius": 36}, "fills": [{"type": "solid", "color": "#1d1d22"}], "transform": {"position": {"keyframes": [{"t": "0.4s", "v": [540, 1400]}, {"t": "1s", "v": [540, 960]}]}}}},
+      {"comp": "main", "layer": {"id": "badge", "kind": "text", "text": "Saved", "size": 120, "start": "2s", "transform": {"position": [540, 960], "scale": {"keyframes": [{"t": "0.5s", "v": [1, 1]}, {"t": "0.53s", "v": [1.3, 1.3]}]}}}}
+    ],
+    "expect": {"craft_max": {"dead_stop": 0, "hard_start": 0, "pop": 0}, "text": ["Saved"], "tools": ["check_craft"]}
+  },
+  {
+    "id": "transition-check",
+    "prompt": "Look at the change from the first scene to the second frame by frame and fix what is wrong with it. Keep both lines and the scene timing.",
+    "scenes": [{"name": "Hook", "start": 0}, {"name": "Turn", "start": "1.5s"}],
+    "setup_layers": [
+      {"comp": "main", "layer": {"id": "before-line", "kind": "text", "text": "Before", "size": 160, "duration": "1.5s", "transform": {"position": [540, 960]}, "transition_out": {"kind": "slide_up", "duration": "0.3s"}}},
+      {"comp": "main", "layer": {"id": "after-line", "kind": "text", "text": "After", "size": 160, "start": "1.8s", "transform": {"position": [540, 960]}, "transition_in": {"kind": "slide_up", "duration": "0.4s"}}}
+    ],
+    "expect": {"text": ["Before", "After"], "tools": ["render_transitions"]},
+    "measures": "The empty frames between the two lines are found on consecutive frames (render_transitions), not on a contact sheet, and closed."
+  },
+  {
+    "id": "camera-push",
+    "setup_layers": [
+      {"comp": "main", "layer": {"id": "screen", "kind": "shape", "shape": {"type": "rect", "size": [900, 1600], "radius": 48}, "fills": [{"type": "solid", "color": "#f2f2f2"}], "transform": {"position": [540, 960]}}},
+      {"comp": "main", "layer": {"id": "button", "kind": "shape", "shape": {"type": "rect", "size": [360, 120], "radius": 60}, "fills": [{"type": "solid", "color": "#2b6cff"}], "transform": {"position": [540, 1450]}}}
+    ],
+    "prompt": "Push the camera into the button over the first second, at about twice the zoom, hold it, then pull back to the whole screen by the end.",
+    "expect": {"min_animated": 1, "json": [{"layer": "button", "contains": "\"parent\""}], "max_tool_calls": 6}
+  },
+  {
+    "id": "morph-dot-to-card",
+    "setup_layers": [
+      {"comp": "main", "layer": {"id": "dot", "kind": "shape", "shape": {"type": "ellipse", "size": [60, 60]}, "fills": [{"type": "solid", "color": "#111111"}], "transform": {"position": [540, 960]}}}
+    ],
+    "prompt": "Turn the dot into a pill 500 wide and 140 tall at 0.5 seconds, then into a 700 by 900 card with 40 px corners at 1.5 seconds. No fades: the shape itself changes.",
+    "expect": {
+      "min_animated": 1,
+      "json": [{"layer": "dot", "contains": "keyframes"}],
+      "craft_max": {"soft_changes": 0, "banned_move": 0},
+      "max_tool_calls": 6
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[package]
+name = "motioon-editor"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+motioon-model.workspace = true
+motioon-engine.workspace = true
+motioon-media.workspace = true
+log = "0.4"
+motioon-mcp = { path = "../motioon-mcp" }
+gpui.workspace = true
+gpui-kit.workspace = true
+vello.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+tokio = { version = "1", features = ["rt-multi-thread"] }
+unicode-segmentation = "1"
+motioon-agent = { path = "../motioon-agent" }
+motioon-production = { path = "../motioon-production" }
+cpal = "0.18"
+pulldown-cmark = { version = "0.13", default-features = false }
+# Code highlighting in the script and shader editor (WESL is a superset of WGSL).
+tree-sitter = "0.25"
+tree-sitter-javascript = "0.25"
+tree-sitter-wesl = "0.1"
+# The channel `Window::prompt` answers on (for an answer given in advance in tests).
+futures = "0.3"
+# Development: to send a window opened in the background to the very back.
+raw-window-handle = "0.6"
+objc2 = "0.6"
+objc2-foundation = "0.3"
+block2 = "0.6"
+objc2-app-kit = { version = "0.3", default-features = false, features = ["NSAccessibility", "NSAccessibilityConstants", "NSAccessibilityElement"] }
+
+[features]
+# A debug control command, `window-capture`, that saves the window's own pixels (not only the
+# canvas) for scenario tests of controls. Needs gpui's test support, so it is off in the app.
+window-capture = ["gpui-kit/test-support"]
+
+[dev-dependencies]
+# gpui-kit's UI integration tests (`#[gpui_kit::test]`, `gpui_kit::test`): the gallery's tests.
+gpui-kit = { workspace = true, features = ["test-support"] }

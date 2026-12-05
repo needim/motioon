@@ -1,0 +1,11 @@
+/target
+.DS_Store
+**/*.motioon/.cache/
+
+# The assistant's chat history (in project bundles, personal)
+**/*.motioon/chat/
+# The history of exports (in project bundles, made on each machine that exports)
+**/*.motioon/exports.json
+
+# Projects people work in, with media that is not ours to publish
+/examples/

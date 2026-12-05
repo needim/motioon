@@ -1,0 +1,244 @@
+{
+  "schema_version": 9,
+  "name": "Quote card",
+  "formats": [
+    {
+      "id": "9x16",
+      "width": 1080,
+      "height": 1920
+    }
+  ],
+  "variables": [
+    {
+      "id": "quote",
+      "name": "Quote",
+      "type": "text",
+      "value": "Make it simple, but significant."
+    },
+    {
+      "id": "author",
+      "name": "Author",
+      "type": "text",
+      "value": "Don Draper"
+    },
+    {
+      "id": "paper",
+      "name": "Background",
+      "type": "color",
+      "value": "#f4efe6"
+    },
+    {
+      "id": "ink",
+      "name": "Text color",
+      "type": "color",
+      "value": "#1f1f1f"
+    },
+    {
+      "id": "accent",
+      "name": "Accent",
+      "type": "color",
+      "value": "#e4572e"
+    }
+  ],
+  "main": "main",
+  "compositions": [
+    {
+      "id": "main",
+      "duration": "5s",
+      "layers": [
+        {
+          "id": "quote-bg",
+          "name": "Background",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              2400,
+              2400
+            ]
+          },
+          "fill": {
+            "var": "paper"
+          },
+          "layout": {
+            "h": "center",
+            "v": "center",
+            "area": "canvas"
+          }
+        },
+        {
+          "id": "quote-mark",
+          "name": "Quote mark",
+          "kind": "text",
+          "text": "“",
+          "size": 360,
+          "font": {
+            "family": "Georgia",
+            "weight": 700
+          },
+          "layout": {
+            "h": "center",
+            "v": "center",
+            "area": "safe"
+          },
+          "transform": {
+            "position": [
+              0,
+              -380
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    0.5,
+                    0.5
+                  ],
+                  "ease": "easeOutBack"
+                },
+                {
+                  "t": "0.5s",
+                  "v": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": 0
+              },
+              {
+                "t": "0.2s",
+                "v": 1
+              }
+            ]
+          },
+          "fills": [
+            {
+              "var": "accent"
+            }
+          ]
+        },
+        {
+          "id": "quote-text",
+          "name": "Quote",
+          "kind": "text",
+          "text": "{{quote}}",
+          "size": 84,
+          "max_width": 860,
+          "align": "center",
+          "font": {
+            "family": "Georgia",
+            "weight": 400
+          },
+          "start": "0.3s",
+          "layout": {
+            "h": "center",
+            "v": "center",
+            "area": "safe"
+          },
+          "transform": {
+            "position": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    0,
+                    30
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "0.8s",
+                  "v": [
+                    0,
+                    -40
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": 0,
+                "ease": "easeOutCubic"
+              },
+              {
+                "t": "0.8s",
+                "v": 1
+              }
+            ]
+          },
+          "fills": [
+            {
+              "var": "ink"
+            }
+          ]
+        },
+        {
+          "id": "quote-author",
+          "name": "Author",
+          "kind": "text",
+          "text": "— {{author}}",
+          "size": 48,
+          "font": {
+            "family": "Helvetica Neue",
+            "weight": 500
+          },
+          "start": "1.2s",
+          "layout": {
+            "h": "center",
+            "v": "center",
+            "area": "safe"
+          },
+          "transform": {
+            "position": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    0,
+                    260
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "0.6s",
+                  "v": [
+                    0,
+                    220
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": 0,
+                "ease": "easeOutCubic"
+              },
+              {
+                "t": "0.6s",
+                "v": 1
+              }
+            ]
+          },
+          "fills": [
+            {
+              "var": "accent"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

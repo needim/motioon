@@ -1,0 +1,152 @@
+{
+  "schema_version": 9,
+  "name": "Lower third",
+  "formats": [
+    {
+      "id": "9x16",
+      "width": 1080,
+      "height": 1920
+    }
+  ],
+  "variables": [
+    {
+      "id": "name",
+      "name": "Name",
+      "type": "text",
+      "value": "Alex Morgan"
+    },
+    {
+      "id": "role",
+      "name": "Role",
+      "type": "text",
+      "value": "Head of Design"
+    },
+    {
+      "id": "accent",
+      "name": "Accent",
+      "type": "color",
+      "value": "#6c5ce7"
+    }
+  ],
+  "main": "main",
+  "compositions": [
+    {
+      "id": "main",
+      "duration": "4s",
+      "layers": [
+        {
+          "id": "lt-bar",
+          "name": "Bar",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              780,
+              170
+            ],
+            "radius": 24
+          },
+          "fill": {
+            "var": "accent"
+          },
+          "motion_blur": true,
+          "layout": {
+            "h": "left",
+            "v": "bottom",
+            "area": "safe"
+          },
+          "transform": {
+            "anchor": [
+              0,
+              1
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    -900,
+                    -160
+                  ],
+                  "ease": "easeOutExpo"
+                },
+                {
+                  "t": "0.5s",
+                  "v": [
+                    0,
+                    -160
+                  ]
+                },
+                {
+                  "t": "3.4s",
+                  "v": [
+                    0,
+                    -160
+                  ],
+                  "ease": "easeInExpo"
+                },
+                {
+                  "t": "4s",
+                  "v": [
+                    -900,
+                    -160
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "lt-name",
+          "name": "Name",
+          "kind": "text",
+          "text": "{{name}}",
+          "size": 62,
+          "parent": "lt-bar",
+          "font": {
+            "family": "Helvetica Neue",
+            "weight": 800
+          },
+          "transform": {
+            "anchor": [
+              0,
+              0.5
+            ],
+            "position": [
+              40,
+              62
+            ]
+          },
+          "fills": [
+            "#ffffff"
+          ]
+        },
+        {
+          "id": "lt-role",
+          "name": "Role",
+          "kind": "text",
+          "text": "{{role}}",
+          "size": 40,
+          "parent": "lt-bar",
+          "font": {
+            "family": "Helvetica Neue",
+            "weight": 500
+          },
+          "transform": {
+            "anchor": [
+              0,
+              0.5
+            ],
+            "position": [
+              40,
+              122
+            ]
+          },
+          "fills": [
+            "#ffffffcc"
+          ]
+        }
+      ]
+    }
+  ]
+}

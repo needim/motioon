@@ -1,0 +1,40 @@
+[package]
+name = "motioon-media"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+objc2 = "0.6"
+objc2-foundation = "0.3"
+objc2-core-foundation = "0.3"
+objc2-av-foundation = { version = "0.3", features = ["objc2-core-media", "objc2-core-video"] }
+objc2-core-media = "0.3"
+objc2-core-video = "0.3"
+block2 = "0.6"
+objc2-core-graphics = "0.3"
+objc2-image-io = "0.3"
+objc2-avf-audio = "0.3"
+objc2-core-audio-types = "0.3"
+objc2-speech = "0.3"
+objc2-vision = { version = "0.3", features = ["objc2-core-graphics", "objc2-core-video", "objc2-image-io"] }
+image.workspace = true
+libc = "0.2"
+serde.workspace = true
+serde_json.workspace = true
+motioon-engine.workspace = true
+motioon-model.workspace = true
+vello.workspace = true
+regex = "1"
+url = "2"
+tempfile = "3"
+resvg = "0.45"
+base64.workspace = true
+# The ElevenLabs key in the login Keychain (already in the tree, through rustls).
+security-framework = "3"
+
+[dev-dependencies]
+image.workspace = true
+serde_json.workspace = true

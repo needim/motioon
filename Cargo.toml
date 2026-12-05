@@ -1,0 +1,45 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.0.1"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[workspace.dependencies]
+motioon-model = { path = "crates/motioon-model" }
+motioon-engine = { path = "crates/motioon-engine" }
+motioon-media = { path = "crates/motioon-media" }
+motioon-script = { path = "crates/motioon-script" }
+vello = "0.11"
+# GPUI compiles its shaders at build time, which needs the Metal Toolchain:
+#   xcodebuild -downloadComponent MetalToolchain
+gpui = { package = "gpui-pre", version = "=0.3.12", default-features = false, features = ["font-kit"] }
+gpui-kit = "0.10.0"
+pollster = "0.4"
+anyhow = "1"
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ulid = "3"
+base64 = "0.23"
+parley = "0.12"
+clap = { version = "4", features = ["derive"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+
+# Full debug info in debug builds grew target/ to tens of GB (on macOS, with
+# split-debuginfo=unpacked, the .o files stay on disk). Stack traces keep their line
+# numbers, local variable info goes, and dependencies carry none.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+
+# GPUI's macOS platform with one fix: system notifications stay off outside an `.app`
+# (the editor carries its Info.plist in the binary, which the original check mistook for a
+# bundle, and the notification center then ended the app). Same version as gpui-kit pins.
+[patch.crates-io]
+gpui-pre-macos = { path = "vendor/gpui-pre-macos" }

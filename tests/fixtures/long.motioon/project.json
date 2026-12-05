@@ -1,0 +1,2873 @@
+{
+ "schema_version": 17,
+ "name": "Long how-to",
+ "formats": [
+  {
+   "id": "9x16",
+   "width": 1080,
+   "height": 1920,
+   "name": "TikTok / Reels"
+  }
+ ],
+ "main": "main",
+ "compositions": [
+  {
+   "id": "main",
+   "name": "Main",
+   "duration": "300s",
+   "background": "#0b0b14",
+   "layers": [
+    {
+     "id": "s0",
+     "name": "Card 0",
+     "kind": "shape",
+     "start": "0s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t0",
+     "name": "Title 0",
+     "kind": "text",
+     "start": "0s",
+     "duration": "5s",
+     "text": "Step 0: open the bag",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s1",
+     "name": "Card 1",
+     "kind": "shape",
+     "start": "6s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t1",
+     "name": "Title 1",
+     "kind": "text",
+     "start": "6s",
+     "duration": "5s",
+     "text": "Step 1: weigh the beans",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s2",
+     "name": "Card 2",
+     "kind": "shape",
+     "start": "12s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t2",
+     "name": "Title 2",
+     "kind": "text",
+     "start": "12s",
+     "duration": "5s",
+     "text": "Step 2: grind them coarse",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s3",
+     "name": "Card 3",
+     "kind": "shape",
+     "start": "18s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t3",
+     "name": "Title 3",
+     "kind": "text",
+     "start": "18s",
+     "duration": "5s",
+     "text": "Step 3: heat the water",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s4",
+     "name": "Card 4",
+     "kind": "shape",
+     "start": "24s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t4",
+     "name": "Title 4",
+     "kind": "text",
+     "start": "24s",
+     "duration": "5s",
+     "text": "Step 4: rinse the filter",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s5",
+     "name": "Card 5",
+     "kind": "shape",
+     "start": "30s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t5",
+     "name": "Title 5",
+     "kind": "text",
+     "start": "30s",
+     "duration": "5s",
+     "text": "Step 5: add the grounds",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s6",
+     "name": "Card 6",
+     "kind": "shape",
+     "start": "36s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t6",
+     "name": "Title 6",
+     "kind": "text",
+     "start": "36s",
+     "duration": "5s",
+     "text": "Step 6: bloom for thirty seconds",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s7",
+     "name": "Card 7",
+     "kind": "shape",
+     "start": "42s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t7",
+     "name": "Title 7",
+     "kind": "text",
+     "start": "42s",
+     "duration": "5s",
+     "text": "Step 7: pour in circles",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s8",
+     "name": "Card 8",
+     "kind": "shape",
+     "start": "48s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t8",
+     "name": "Title 8",
+     "kind": "text",
+     "start": "48s",
+     "duration": "5s",
+     "text": "Step 8: wait for the drip",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s9",
+     "name": "Card 9",
+     "kind": "shape",
+     "start": "54s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t9",
+     "name": "Title 9",
+     "kind": "text",
+     "start": "54s",
+     "duration": "5s",
+     "text": "Step 9: swirl the jug",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s10",
+     "name": "Card 10",
+     "kind": "shape",
+     "start": "60s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t10",
+     "name": "Title 10",
+     "kind": "text",
+     "start": "60s",
+     "duration": "5s",
+     "text": "Step 10: pour the milk",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s11",
+     "name": "Card 11",
+     "kind": "shape",
+     "start": "66s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t11",
+     "name": "Title 11",
+     "kind": "text",
+     "start": "66s",
+     "duration": "5s",
+     "text": "Step 11: froth it",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s12",
+     "name": "Card 12",
+     "kind": "shape",
+     "start": "72s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t12",
+     "name": "Title 12",
+     "kind": "text",
+     "start": "72s",
+     "duration": "5s",
+     "text": "Step 12: tap out the bubbles",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s13",
+     "name": "Card 13",
+     "kind": "shape",
+     "start": "78s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t13",
+     "name": "Title 13",
+     "kind": "text",
+     "start": "78s",
+     "duration": "5s",
+     "text": "Step 13: warm the cup",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s14",
+     "name": "Card 14",
+     "kind": "shape",
+     "start": "84s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t14",
+     "name": "Title 14",
+     "kind": "text",
+     "start": "84s",
+     "duration": "5s",
+     "text": "Step 14: pour the shot",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s15",
+     "name": "Card 15",
+     "kind": "shape",
+     "start": "90s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t15",
+     "name": "Title 15",
+     "kind": "text",
+     "start": "90s",
+     "duration": "5s",
+     "text": "Step 15: draw a heart",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s16",
+     "name": "Card 16",
+     "kind": "shape",
+     "start": "96s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t16",
+     "name": "Title 16",
+     "kind": "text",
+     "start": "96s",
+     "duration": "5s",
+     "text": "Step 16: wipe the steam wand",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s17",
+     "name": "Card 17",
+     "kind": "shape",
+     "start": "102s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t17",
+     "name": "Title 17",
+     "kind": "text",
+     "start": "102s",
+     "duration": "5s",
+     "text": "Step 17: clean the basket",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s18",
+     "name": "Card 18",
+     "kind": "shape",
+     "start": "108s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t18",
+     "name": "Title 18",
+     "kind": "text",
+     "start": "108s",
+     "duration": "5s",
+     "text": "Step 18: fold the box",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s19",
+     "name": "Card 19",
+     "kind": "shape",
+     "start": "114s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t19",
+     "name": "Title 19",
+     "kind": "text",
+     "start": "114s",
+     "duration": "5s",
+     "text": "Step 19: seal the bag",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s20",
+     "name": "Card 20",
+     "kind": "shape",
+     "start": "120s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t20",
+     "name": "Title 20",
+     "kind": "text",
+     "start": "120s",
+     "duration": "5s",
+     "text": "Step 20: open the bag",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s21",
+     "name": "Card 21",
+     "kind": "shape",
+     "start": "126s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t21",
+     "name": "Title 21",
+     "kind": "text",
+     "start": "126s",
+     "duration": "5s",
+     "text": "Step 21: weigh the beans",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s22",
+     "name": "Card 22",
+     "kind": "shape",
+     "start": "132s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t22",
+     "name": "Title 22",
+     "kind": "text",
+     "start": "132s",
+     "duration": "5s",
+     "text": "Step 22: grind them coarse",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s23",
+     "name": "Card 23",
+     "kind": "shape",
+     "start": "138s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t23",
+     "name": "Title 23",
+     "kind": "text",
+     "start": "138s",
+     "duration": "5s",
+     "text": "Step 23: heat the water",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s24",
+     "name": "Card 24",
+     "kind": "shape",
+     "start": "144s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t24",
+     "name": "Title 24",
+     "kind": "text",
+     "start": "144s",
+     "duration": "5s",
+     "text": "Step 24: rinse the filter",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s25",
+     "name": "Card 25",
+     "kind": "shape",
+     "start": "150s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t25",
+     "name": "Title 25",
+     "kind": "text",
+     "start": "150s",
+     "duration": "5s",
+     "text": "Step 25: add the grounds",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s26",
+     "name": "Card 26",
+     "kind": "shape",
+     "start": "156s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t26",
+     "name": "Title 26",
+     "kind": "text",
+     "start": "156s",
+     "duration": "5s",
+     "text": "Step 26: bloom for thirty seconds",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s27",
+     "name": "Card 27",
+     "kind": "shape",
+     "start": "162s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t27",
+     "name": "Title 27",
+     "kind": "text",
+     "start": "162s",
+     "duration": "5s",
+     "text": "Step 27: pour in circles",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s28",
+     "name": "Card 28",
+     "kind": "shape",
+     "start": "168s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t28",
+     "name": "Title 28",
+     "kind": "text",
+     "start": "168s",
+     "duration": "5s",
+     "text": "Step 28: wait for the drip",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s29",
+     "name": "Card 29",
+     "kind": "shape",
+     "start": "174s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t29",
+     "name": "Title 29",
+     "kind": "text",
+     "start": "174s",
+     "duration": "5s",
+     "text": "Step 29: swirl the jug",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s30",
+     "name": "Card 30",
+     "kind": "shape",
+     "start": "180s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t30",
+     "name": "Title 30",
+     "kind": "text",
+     "start": "180s",
+     "duration": "5s",
+     "text": "Step 30: pour the milk",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s31",
+     "name": "Card 31",
+     "kind": "shape",
+     "start": "186s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t31",
+     "name": "Title 31",
+     "kind": "text",
+     "start": "186s",
+     "duration": "5s",
+     "text": "Step 31: froth it",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s32",
+     "name": "Card 32",
+     "kind": "shape",
+     "start": "192s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t32",
+     "name": "Title 32",
+     "kind": "text",
+     "start": "192s",
+     "duration": "5s",
+     "text": "Step 32: tap out the bubbles",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s33",
+     "name": "Card 33",
+     "kind": "shape",
+     "start": "198s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t33",
+     "name": "Title 33",
+     "kind": "text",
+     "start": "198s",
+     "duration": "5s",
+     "text": "Step 33: warm the cup",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s34",
+     "name": "Card 34",
+     "kind": "shape",
+     "start": "204s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t34",
+     "name": "Title 34",
+     "kind": "text",
+     "start": "204s",
+     "duration": "5s",
+     "text": "Step 34: pour the shot",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s35",
+     "name": "Card 35",
+     "kind": "shape",
+     "start": "210s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t35",
+     "name": "Title 35",
+     "kind": "text",
+     "start": "210s",
+     "duration": "5s",
+     "text": "Step 35: draw a heart",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s36",
+     "name": "Card 36",
+     "kind": "shape",
+     "start": "216s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t36",
+     "name": "Title 36",
+     "kind": "text",
+     "start": "216s",
+     "duration": "5s",
+     "text": "Step 36: wipe the steam wand",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s37",
+     "name": "Card 37",
+     "kind": "shape",
+     "start": "222s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t37",
+     "name": "Title 37",
+     "kind": "text",
+     "start": "222s",
+     "duration": "5s",
+     "text": "Step 37: clean the basket",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s38",
+     "name": "Card 38",
+     "kind": "shape",
+     "start": "228s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t38",
+     "name": "Title 38",
+     "kind": "text",
+     "start": "228s",
+     "duration": "5s",
+     "text": "Step 38: fold the box",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s39",
+     "name": "Card 39",
+     "kind": "shape",
+     "start": "234s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t39",
+     "name": "Title 39",
+     "kind": "text",
+     "start": "234s",
+     "duration": "5s",
+     "text": "Step 39: seal the bag",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s40",
+     "name": "Card 40",
+     "kind": "shape",
+     "start": "240s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t40",
+     "name": "Title 40",
+     "kind": "text",
+     "start": "240s",
+     "duration": "5s",
+     "text": "Step 40: open the bag",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s41",
+     "name": "Card 41",
+     "kind": "shape",
+     "start": "246s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t41",
+     "name": "Title 41",
+     "kind": "text",
+     "start": "246s",
+     "duration": "5s",
+     "text": "Step 41: weigh the beans",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s42",
+     "name": "Card 42",
+     "kind": "shape",
+     "start": "252s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t42",
+     "name": "Title 42",
+     "kind": "text",
+     "start": "252s",
+     "duration": "5s",
+     "text": "Step 42: grind them coarse",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s43",
+     "name": "Card 43",
+     "kind": "shape",
+     "start": "258s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t43",
+     "name": "Title 43",
+     "kind": "text",
+     "start": "258s",
+     "duration": "5s",
+     "text": "Step 43: heat the water",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s44",
+     "name": "Card 44",
+     "kind": "shape",
+     "start": "264s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t44",
+     "name": "Title 44",
+     "kind": "text",
+     "start": "264s",
+     "duration": "5s",
+     "text": "Step 44: rinse the filter",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s45",
+     "name": "Card 45",
+     "kind": "shape",
+     "start": "270s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t45",
+     "name": "Title 45",
+     "kind": "text",
+     "start": "270s",
+     "duration": "5s",
+     "text": "Step 45: add the grounds",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s46",
+     "name": "Card 46",
+     "kind": "shape",
+     "start": "276s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t46",
+     "name": "Title 46",
+     "kind": "text",
+     "start": "276s",
+     "duration": "5s",
+     "text": "Step 46: bloom for thirty seconds",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s47",
+     "name": "Card 47",
+     "kind": "shape",
+     "start": "282s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t47",
+     "name": "Title 47",
+     "kind": "text",
+     "start": "282s",
+     "duration": "5s",
+     "text": "Step 47: pour in circles",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s48",
+     "name": "Card 48",
+     "kind": "shape",
+     "start": "288s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t48",
+     "name": "Title 48",
+     "kind": "text",
+     "start": "288s",
+     "duration": "5s",
+     "text": "Step 48: wait for the drip",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    },
+    {
+     "id": "s49",
+     "name": "Card 49",
+     "kind": "shape",
+     "start": "294s",
+     "duration": "5s",
+     "shape": {
+      "type": "rect",
+      "size": [
+       900,
+       220
+      ],
+      "radius": 40
+     },
+     "fill": "#1c1917",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ],
+      "scale": {
+       "keyframes": [
+        {
+         "t": "0s",
+         "v": [
+          0.9,
+          0.9
+         ],
+         "ease": "easeOutCubic"
+        },
+        {
+         "t": "0.4s",
+         "v": [
+          1,
+          1
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "t49",
+     "name": "Title 49",
+     "kind": "text",
+     "start": "294s",
+     "duration": "5s",
+     "text": "Step 49: swirl the jug",
+     "size": 64,
+     "color": "#ffffff",
+     "transform": {
+      "position": [
+       540,
+       1500
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

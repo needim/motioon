@@ -1,0 +1,3868 @@
+{
+  "schema_version": 17,
+  "name": "Test projesi (tüm özellikler)",
+  "formats": [
+    {
+      "id": "9x16",
+      "name": "TikTok / Reels",
+      "width": 1080,
+      "height": 1920,
+      "safe_area": "reels"
+    },
+    {
+      "id": "1x1",
+      "name": "Feed",
+      "width": 1080,
+      "height": 1080,
+      "safe_area": "square",
+      "overrides": [
+        {
+          "layer": "glow",
+          "path": "transform.position",
+          "value": [
+            540,
+            440
+          ]
+        },
+        {
+          "layer": "spinner",
+          "path": "transform.position",
+          "value": [
+            540,
+            146
+          ]
+        },
+        {
+          "layer": "card",
+          "path": "shape.size",
+          "value": [
+            840,
+            620
+          ]
+        },
+        {
+          "layer": "card",
+          "path": "transform.position",
+          "value": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": [
+                  540,
+                  800
+                ],
+                "ease": "easeOutCubic"
+              },
+              {
+                "t": "0.8s",
+                "v": [
+                  540,
+                  540
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "layer": "accent",
+          "path": "transform.position",
+          "value": [
+            420,
+            110
+          ]
+        },
+        {
+          "layer": "title",
+          "path": "transform.position",
+          "value": [
+            420,
+            240
+          ]
+        },
+        {
+          "layer": "title",
+          "path": "size",
+          "value": 130
+        },
+        {
+          "layer": "subtitle",
+          "path": "transform.position",
+          "value": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": [
+                  420,
+                  470
+                ],
+                "ease": "easeOutCubic"
+              },
+              {
+                "t": "0.6s",
+                "v": [
+                  420,
+                  440
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "layer": "cta",
+          "path": "layout",
+          "value": {
+            "h": "center",
+            "v": "bottom",
+            "area": "safe"
+          }
+        },
+        {
+          "layer": "cta",
+          "path": "transform.position",
+          "value": [
+            0,
+            -80
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "id": "product",
+      "name": "Ürün adı",
+      "type": "text",
+      "value": "Karamelli Cold Brew"
+    },
+    {
+      "id": "tagline",
+      "name": "Slogan",
+      "type": "text",
+      "value": "Yaz boyunca serin kal"
+    },
+    {
+      "id": "price",
+      "name": "Fiyat",
+      "type": "number",
+      "value": 89
+    },
+    {
+      "id": "cta",
+      "name": "Düğme metni",
+      "type": "text",
+      "value": "Şimdi sipariş ver"
+    },
+    {
+      "id": "accent",
+      "name": "Vurgu rengi",
+      "type": "color",
+      "value": "#fbbf24"
+    }
+  ],
+  "brand": {
+    "colors": [
+      {
+        "id": "primary",
+        "name": "Ana renk",
+        "value": "#f97316"
+      },
+      {
+        "id": "dark",
+        "name": "Koyu",
+        "value": "#1c1917"
+      },
+      {
+        "id": "light",
+        "name": "Açık",
+        "value": "#fff7ed"
+      },
+      {
+        "id": "violet",
+        "name": "Mor",
+        "value": "#8b5cf6"
+      }
+    ],
+    "fonts": [
+      {
+        "id": "heading",
+        "family": "Figtree",
+        "weight": 800
+      },
+      {
+        "id": "body",
+        "family": "Figtree",
+        "weight": 500
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "font-figtree-400",
+      "name": "Figtree",
+      "path": "assets/fonts/figtree-400.ttf",
+      "kind": "font",
+      "width": 0,
+      "height": 0
+    },
+    {
+      "id": "font-figtree-600",
+      "name": "Figtree",
+      "path": "assets/fonts/figtree-600.ttf",
+      "kind": "font",
+      "width": 0,
+      "height": 0
+    },
+    {
+      "id": "font-figtree-800",
+      "name": "Figtree",
+      "path": "assets/fonts/figtree-800.ttf",
+      "kind": "font",
+      "width": 0,
+      "height": 0
+    },
+    {
+      "id": "voice",
+      "name": "voice.m4a",
+      "path": "assets/voice.m4a",
+      "kind": "audio",
+      "width": 0,
+      "height": 0,
+      "duration": "7.07s",
+      "has_audio": true
+    },
+    {
+      "id": "beat",
+      "name": "beat.m4a",
+      "path": "assets/beat.m4a",
+      "kind": "audio",
+      "width": 0,
+      "height": 0,
+      "duration": "8s",
+      "has_audio": true
+    },
+    {
+      "id": "clip",
+      "name": "clip.mp4",
+      "path": "assets/clip.mp4",
+      "kind": "video",
+      "width": 270,
+      "height": 480,
+      "duration": "4s",
+      "fps": 30.0
+    },
+    {
+      "id": "poster",
+      "name": "poster.png",
+      "path": "assets/poster.png",
+      "kind": "image",
+      "width": 270,
+      "height": 480
+    }
+  ],
+  "main": "main",
+  "compositions": [
+    {
+      "id": "main",
+      "name": "Ana",
+      "duration": "4s",
+      "background": "#0b0b14",
+      "layers": [
+        {
+          "id": "glow",
+          "name": "Arka plan ışığı",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              1400,
+              1400
+            ]
+          },
+          "fill": "#7c3aed",
+          "blend": "screen",
+          "transform": {
+            "position": [
+              540,
+              760
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    0.4,
+                    0.4
+                  ],
+                  "ease": "spring(1, 60, 9)"
+                },
+                {
+                  "t": "1.6s",
+                  "v": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": 0,
+                "ease": "easeOutQuad"
+              },
+              {
+                "t": "1s",
+                "v": 0.35
+              }
+            ]
+          }
+        },
+        {
+          "id": "spinner",
+          "name": "Döner grup",
+          "kind": "null",
+          "transform": {
+            "position": [
+              540,
+              330
+            ],
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": 0
+                },
+                {
+                  "t": "4s",
+                  "v": 360
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "dot-a",
+          "name": "Nokta A",
+          "kind": "shape",
+          "parent": "spinner",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              28,
+              28
+            ]
+          },
+          "fill": "#a78bfa",
+          "transform": {
+            "position": [
+              70,
+              0
+            ]
+          }
+        },
+        {
+          "id": "dot-b",
+          "name": "Nokta B",
+          "kind": "shape",
+          "parent": "spinner",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              28,
+              28
+            ]
+          },
+          "fill": "#f472b6",
+          "transform": {
+            "position": [
+              -35,
+              60.62
+            ]
+          }
+        },
+        {
+          "id": "dot-c",
+          "name": "Nokta C",
+          "kind": "shape",
+          "parent": "spinner",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              28,
+              28
+            ]
+          },
+          "fill": "#60a5fa",
+          "transform": {
+            "position": [
+              -35,
+              -60.62
+            ]
+          }
+        },
+        {
+          "id": "card",
+          "name": "Kart",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              800,
+              820
+            ],
+            "radius": 48
+          },
+          "fill": "#18181b",
+          "stroke": {
+            "color": "#3f3f46",
+            "width": 2
+          },
+          "transform": {
+            "position": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    540,
+                    1150
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "0.8s",
+                  "v": [
+                    540,
+                    850
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": 0,
+                "ease": "easeOutQuad"
+              },
+              {
+                "t": "0.6s",
+                "v": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "accent",
+          "name": "Vurgu çizgisi",
+          "kind": "shape",
+          "parent": "card",
+          "shape": {
+            "type": "rect",
+            "size": [
+              160,
+              12
+            ],
+            "radius": 6
+          },
+          "fill": "#a78bfa",
+          "transform": {
+            "position": [
+              400,
+              220
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0.5s",
+                  "v": [
+                    0,
+                    1
+                  ],
+                  "ease": "spring(1, 170, 16)"
+                },
+                {
+                  "t": "1.3s",
+                  "v": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "title",
+          "name": "Başlık",
+          "kind": "text",
+          "parent": "card",
+          "text": "motioon",
+          "font": {
+            "family": "Figtree",
+            "weight": 700
+          },
+          "size": 150,
+          "color": "#ffffff",
+          "align": "center",
+          "transform": {
+            "position": [
+              400,
+              380
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0.3s",
+                  "v": [
+                    0.8,
+                    0.8
+                  ],
+                  "ease": "spring(1, 180, 12)"
+                },
+                {
+                  "t": "1.1s",
+                  "v": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0.3s",
+                "v": 0,
+                "ease": "easeOutQuad"
+              },
+              {
+                "t": "0.7s",
+                "v": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "subtitle",
+          "name": "Alt başlık",
+          "kind": "text",
+          "parent": "card",
+          "start": "0.6s",
+          "text": "Yapay zekâ ile\nhareketli videolar",
+          "font": {
+            "family": "Figtree",
+            "weight": 400
+          },
+          "size": 64,
+          "color": "#a1a1aa",
+          "align": "center",
+          "transform": {
+            "position": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    400,
+                    660
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "0.6s",
+                  "v": [
+                    400,
+                    620
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": 0,
+                "ease": "easeOutQuad"
+              },
+              {
+                "t": "0.5s",
+                "v": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "cta",
+          "name": "Düğme",
+          "kind": "shape",
+          "start": "1.4s",
+          "shape": {
+            "type": "rect",
+            "size": [
+              560,
+              128
+            ],
+            "radius": 64
+          },
+          "fill": "#8b5cf6",
+          "transform": {
+            "position": [
+              540,
+              1400
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "spring(1, 200, 14)"
+                },
+                {
+                  "t": "0.9s",
+                  "v": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "cta-label",
+          "name": "Düğme yazısı",
+          "kind": "text",
+          "parent": "cta",
+          "start": "1.4s",
+          "text": "Hemen dene",
+          "font": {
+            "family": "Figtree",
+            "weight": 600
+          },
+          "size": 52,
+          "color": "#ffffff",
+          "align": "center",
+          "transform": {
+            "position": [
+              280,
+              64
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "text",
+      "name": "Ana",
+      "duration": "4s",
+      "background": "#111827",
+      "layers": [
+        {
+          "id": "text-pop",
+          "name": "pop_by_char",
+          "kind": "text",
+          "text": "Yepyeni özellik",
+          "size": 74,
+          "color": "#f472b6",
+          "font": {
+            "family": "Figtree",
+            "weight": 800
+          },
+          "align": "center",
+          "start": "0.20s",
+          "transform": {
+            "position": [
+              540,
+              260
+            ]
+          },
+          "animators": [
+            {
+              "unit": "char",
+              "stagger": "35ms",
+              "duration": "450ms",
+              "ease": "easeOutBack",
+              "from": {
+                "opacity": 0,
+                "scale": 0.3
+              }
+            }
+          ]
+        },
+        {
+          "id": "text-rise",
+          "name": "rise_by_word",
+          "kind": "text",
+          "text": "Kelime kelime yükselen metin",
+          "size": 60,
+          "color": "#ffffff",
+          "font": {
+            "family": "Figtree",
+            "weight": 600
+          },
+          "align": "center",
+          "start": "0.55s",
+          "transform": {
+            "position": [
+              540,
+              560
+            ]
+          },
+          "animators": [
+            {
+              "unit": "word",
+              "stagger": "90ms",
+              "duration": "600ms",
+              "ease": "easeOutCubic",
+              "from": {
+                "opacity": 0,
+                "position": [
+                  0,
+                  40
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "text-drop",
+          "name": "drop_by_char",
+          "kind": "text",
+          "text": "ÇILGIN İNDİRİM",
+          "size": 80,
+          "color": "#facc15",
+          "font": {
+            "family": "Figtree",
+            "weight": 800
+          },
+          "align": "center",
+          "start": "0.90s",
+          "transform": {
+            "position": [
+              540,
+              860
+            ]
+          },
+          "animators": [
+            {
+              "unit": "char",
+              "stagger": "40ms",
+              "duration": "700ms",
+              "ease": "spring(1, 180, 12)",
+              "from": {
+                "opacity": 0,
+                "position": [
+                  0,
+                  -60
+                ],
+                "rotation": -10
+              }
+            }
+          ]
+        },
+        {
+          "id": "text-lines",
+          "name": "slide_in_by_line",
+          "kind": "text",
+          "text": "Satır satır\nkayarak giren\nbir başlık",
+          "size": 58,
+          "color": "#a5f3fc",
+          "font": {
+            "family": "Figtree",
+            "weight": 600
+          },
+          "align": "center",
+          "start": "1.25s",
+          "transform": {
+            "position": [
+              540,
+              1160
+            ]
+          },
+          "animators": [
+            {
+              "unit": "line",
+              "stagger": "150ms",
+              "duration": "700ms",
+              "ease": "easeOutQuart",
+              "from": {
+                "opacity": 0,
+                "position": [
+                  -80,
+                  0
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "text-type",
+          "name": "typewriter",
+          "kind": "text",
+          "text": "yazılıyor...",
+          "size": 56,
+          "color": "#a1a1aa",
+          "font": {
+            "family": "Figtree",
+            "weight": 600
+          },
+          "align": "center",
+          "start": "1.60s",
+          "transform": {
+            "position": [
+              540,
+              1500
+            ]
+          },
+          "animators": [
+            {
+              "unit": "char",
+              "stagger": "55ms",
+              "duration": "1ms",
+              "ease": "hold",
+              "from": {
+                "opacity": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "promo",
+      "name": "Ana",
+      "duration": "4s",
+      "background": {
+        "var": "brand.dark"
+      },
+      "layers": [
+        {
+          "id": "promo-glow",
+          "name": "Işık",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              1300,
+              1300
+            ]
+          },
+          "fill": {
+            "var": "accent"
+          },
+          "blend": "screen",
+          "transform": {
+            "position": [
+              540,
+              700
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    0.5,
+                    0.5
+                  ],
+                  "ease": "spring(1, 60, 10)"
+                },
+                {
+                  "t": "1.5s",
+                  "v": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": 0,
+                "ease": "easeOutQuad"
+              },
+              {
+                "t": "1s",
+                "v": 0.22
+              }
+            ]
+          }
+        },
+        {
+          "id": "promo-product",
+          "name": "Ürün adı",
+          "kind": "text",
+          "text": "{{product}}",
+          "font": {
+            "brand": "heading"
+          },
+          "size": 108,
+          "color": {
+            "var": "brand.light"
+          },
+          "align": "center",
+          "max_width": 900,
+          "line_height": 1.05,
+          "start": "0.2s",
+          "transform": {
+            "position": [
+              540,
+              560
+            ]
+          },
+          "animators": [
+            {
+              "unit": "word",
+              "stagger": "110ms",
+              "duration": "650ms",
+              "ease": "easeOutCubic",
+              "from": {
+                "opacity": 0,
+                "position": [
+                  0,
+                  50
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "promo-tagline",
+          "name": "Slogan",
+          "kind": "text",
+          "text": "{{tagline}}",
+          "font": {
+            "brand": "body"
+          },
+          "size": 54,
+          "color": {
+            "var": "accent"
+          },
+          "align": "center",
+          "start": "0.9s",
+          "transform": {
+            "position": [
+              540,
+              790
+            ]
+          },
+          "animators": [
+            {
+              "unit": "char",
+              "stagger": "25ms",
+              "duration": "350ms",
+              "ease": "easeOutCubic",
+              "from": {
+                "opacity": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "promo-tag",
+          "name": "Fiyat etiketi",
+          "kind": "precomp",
+          "comp": "price-tag",
+          "start": "1.3s",
+          "transform": {
+            "position": [
+              540,
+              1110
+            ]
+          }
+        },
+        {
+          "id": "promo-cta",
+          "name": "Düğme",
+          "kind": "shape",
+          "start": "2s",
+          "shape": {
+            "type": "rect",
+            "size": [
+              620,
+              132
+            ],
+            "radius": 66
+          },
+          "fill": {
+            "var": "brand.primary"
+          },
+          "layout": {
+            "h": "center",
+            "v": "bottom",
+            "area": "safe"
+          },
+          "transform": {
+            "position": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    0,
+                    60
+                  ],
+                  "ease": "easeOutBack"
+                },
+                {
+                  "t": "0.6s",
+                  "v": [
+                    0,
+                    -80
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": 0
+              },
+              {
+                "t": "0.25s",
+                "v": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "promo-cta-label",
+          "name": "Düğme yazısı",
+          "kind": "text",
+          "parent": "promo-cta",
+          "start": "2s",
+          "text": "{{cta}}",
+          "font": {
+            "brand": "heading"
+          },
+          "size": 52,
+          "color": {
+            "var": "brand.light"
+          },
+          "align": "center",
+          "transform": {
+            "position": [
+              310,
+              66
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "price-tag",
+      "name": "Fiyat etiketi",
+      "duration": "4s",
+      "layers": [
+        {
+          "id": "promo-badge",
+          "name": "Rozet",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              340,
+              340
+            ]
+          },
+          "fill": {
+            "var": "brand.primary"
+          },
+          "transform": {
+            "position": [
+              540,
+              960
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    0,
+                    0
+                  ],
+                  "ease": "spring(1, 170, 11)"
+                },
+                {
+                  "t": "0.9s",
+                  "v": [
+                    1,
+                    1
+                  ]
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": -25,
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "0.9s",
+                  "v": -8
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "promo-badge-label",
+          "name": "SADECE",
+          "kind": "text",
+          "parent": "promo-badge",
+          "text": "SADECE",
+          "font": {
+            "brand": "body"
+          },
+          "size": 36,
+          "color": {
+            "var": "brand.dark"
+          },
+          "align": "center",
+          "transform": {
+            "position": [
+              170,
+              105
+            ]
+          }
+        },
+        {
+          "id": "promo-badge-price",
+          "name": "Fiyat",
+          "kind": "text",
+          "parent": "promo-badge",
+          "text": "{{price}}₺",
+          "font": {
+            "brand": "heading"
+          },
+          "size": 116,
+          "color": {
+            "var": "brand.light"
+          },
+          "align": "center",
+          "transform": {
+            "position": [
+              170,
+              195
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "fx",
+      "name": "Ana",
+      "duration": "4s",
+      "background": "#0b0a1f",
+      "layers": [
+        {
+          "id": "fx-bg",
+          "name": "Arka plan",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              1080.0,
+              1920.0
+            ],
+            "radius": 0.0
+          },
+          "fill": "#1e1b4b",
+          "start": "0s",
+          "transform": {
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "position": [
+              540.0,
+              960.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "rotation": 0.0
+          },
+          "opacity": 1.0,
+          "effects": [
+            {
+              "type": "vignette",
+              "amount": 0.7,
+              "softness": 0.6
+            },
+            {
+              "type": "grain",
+              "amount": 0.06,
+              "size": 2.0
+            }
+          ]
+        },
+        {
+          "id": "fx-orb",
+          "name": "Bulanık küre",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              700.0,
+              700.0
+            ]
+          },
+          "fill": "#db2777",
+          "start": "0s",
+          "transform": {
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "position": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    300.0,
+                    700.0
+                  ],
+                  "ease": "easeInOutSine"
+                },
+                {
+                  "t": "4s",
+                  "v": [
+                    780.0,
+                    900.0
+                  ]
+                }
+              ]
+            },
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "rotation": 0.0
+          },
+          "opacity": 0.8,
+          "effects": [
+            {
+              "type": "blur",
+              "radius": 160.0
+            }
+          ]
+        },
+        {
+          "id": "fx-dust",
+          "name": "Toz",
+          "kind": "particles",
+          "preset": "dust",
+          "emitter": {
+            "type": "rect",
+            "size": [
+              1200.0,
+              2000.0
+            ]
+          },
+          "rate": 25.0,
+          "burst": 60,
+          "lifetime": 6.0,
+          "lifetime_var": 0.4,
+          "speed": 25.0,
+          "speed_var": 0.6,
+          "direction": 0.0,
+          "spread": 360.0,
+          "gravity": [
+            0.0,
+            0.0
+          ],
+          "drag": 0.0,
+          "size": 6.0,
+          "size_var": 0.7,
+          "size_end": 1.0,
+          "colors": [
+            "#ffffff",
+            "#fef3c7"
+          ],
+          "fade": 0.35,
+          "spin": 0.0,
+          "wobble": 15.0,
+          "wobble_freq": 0.3,
+          "twinkle": 0.3,
+          "shape": "circle",
+          "seed": 13,
+          "max": 400,
+          "start": "0s",
+          "transform": {
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "position": [
+              540.0,
+              960.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "rotation": 0.0
+          },
+          "opacity": 0.6
+        },
+        {
+          "id": "fx-card",
+          "name": "Kart",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              760.0,
+              520.0
+            ],
+            "radius": 48.0
+          },
+          "fill": "#ffffff",
+          "start": "0s",
+          "transform": {
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "position": [
+              540.0,
+              1080.0
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0.2s",
+                  "v": [
+                    0.6,
+                    0.6
+                  ],
+                  "ease": "spring(1, 120, 12)"
+                },
+                {
+                  "t": "1.2s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              ]
+            },
+            "rotation": 0.0
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0.2s",
+                "v": 0.0,
+                "ease": "easeOutQuad"
+              },
+              {
+                "t": "0.6s",
+                "v": 1.0
+              }
+            ]
+          },
+          "effects": [
+            {
+              "type": "drop_shadow",
+              "color": "#000000",
+              "offset": [
+                0.0,
+                40.0
+              ],
+              "blur": 80.0,
+              "opacity": 0.55
+            }
+          ]
+        },
+        {
+          "id": "fx-price",
+          "name": "Fiyat",
+          "kind": "text",
+          "text": "%50 İNDİRİM",
+          "font": {
+            "family": "Figtree",
+            "weight": 900.0
+          },
+          "size": 110.0,
+          "color": "#111827",
+          "align": "center",
+          "line_height": 1.2,
+          "letter_spacing": 0.0,
+          "start": "0s",
+          "transform": {
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "position": [
+              540.0,
+              1080.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "rotation": 0.0
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0.5s",
+                "v": 0.0,
+                "ease": "easeOutQuad"
+              },
+              {
+                "t": "0.9s",
+                "v": 1.0
+              }
+            ]
+          },
+          "effects": [
+            {
+              "type": "chromatic_aberration",
+              "amount": {
+                "keyframes": [
+                  {
+                    "t": "0.9s",
+                    "v": 14.0,
+                    "ease": "easeOutCubic"
+                  },
+                  {
+                    "t": "1.5s",
+                    "v": 0.0
+                  }
+                ]
+              },
+              "angle": 0.0
+            }
+          ]
+        },
+        {
+          "id": "fx-title",
+          "name": "Başlık",
+          "kind": "text",
+          "text": "YAZ FIRSATI",
+          "font": {
+            "family": "Figtree",
+            "weight": 900.0
+          },
+          "size": 150.0,
+          "color": "#fde047",
+          "align": "center",
+          "line_height": 1.2,
+          "letter_spacing": 0.0,
+          "animators": [
+            {
+              "unit": "char",
+              "direction": "in",
+              "delay": "0s",
+              "stagger": "0.05s",
+              "duration": "0.5s",
+              "ease": "easeOutBack",
+              "order": "forward",
+              "from": {
+                "opacity": 0.0,
+                "scale": 0.4
+              }
+            }
+          ],
+          "start": "0s",
+          "transform": {
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "position": [
+              540.0,
+              520.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "rotation": 0.0
+          },
+          "opacity": 1.0,
+          "effects": [
+            {
+              "type": "glow",
+              "radius": 40.0,
+              "intensity": {
+                "keyframes": [
+                  {
+                    "t": "0.5s",
+                    "v": 0.0,
+                    "ease": "easeOutCubic"
+                  },
+                  {
+                    "t": "1.5s",
+                    "v": 1.4,
+                    "ease": "easeInOutSine"
+                  },
+                  {
+                    "t": "4s",
+                    "v": 0.8
+                  }
+                ]
+              },
+              "color": "#f59e0b"
+            },
+            {
+              "type": "wave",
+              "amplitude": {
+                "keyframes": [
+                  {
+                    "t": "0s",
+                    "v": 10.0
+                  },
+                  {
+                    "t": "1s",
+                    "v": 0.0
+                  }
+                ]
+              },
+              "wavelength": 180.0,
+              "speed": 2.0,
+              "angle": 90.0
+            }
+          ]
+        },
+        {
+          "id": "fx-sparkle",
+          "name": "Parıltı",
+          "kind": "particles",
+          "preset": "sparkle",
+          "emitter": {
+            "type": "rect",
+            "size": [
+              900,
+              240
+            ]
+          },
+          "rate": 18,
+          "lifetime": 1.2,
+          "lifetime_var": 0.4,
+          "speed": 20,
+          "spread": 360,
+          "size": 30,
+          "size_var": 0.5,
+          "size_end": 0.2,
+          "colors": [
+            "#ffffff",
+            "#fde68a",
+            "#fef3c7"
+          ],
+          "fade": 0.4,
+          "spin": 90,
+          "twinkle": 0.6,
+          "shape": "star",
+          "seed": 3,
+          "transform": {
+            "position": [
+              540,
+              520
+            ]
+          },
+          "start": "0.8s"
+        },
+        {
+          "id": "fx-confetti",
+          "name": "Konfeti",
+          "kind": "particles",
+          "preset": "confetti",
+          "emitter": {
+            "type": "line",
+            "width": 200.0
+          },
+          "rate": 0.0,
+          "burst": 180,
+          "lifetime": 3.5,
+          "lifetime_var": 0.3,
+          "speed": 2400.0,
+          "speed_var": 0.45,
+          "direction": 0.0,
+          "spread": 60.0,
+          "gravity": [
+            0.0,
+            700.0
+          ],
+          "drag": 1.4,
+          "size": 24.0,
+          "size_var": 0.4,
+          "size_end": 1.0,
+          "colors": [
+            "#f43f5e",
+            "#f59e0b",
+            "#22c55e",
+            "#3b82f6",
+            "#a855f7",
+            "#fde047"
+          ],
+          "fade": 0.1,
+          "spin": 540.0,
+          "wobble": 30.0,
+          "wobble_freq": 1.2,
+          "twinkle": 0.0,
+          "shape": "confetti",
+          "seed": 7,
+          "max": 2000,
+          "start": "1.2s",
+          "transform": {
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "position": [
+              540.0,
+              1750.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "rotation": 0.0
+          },
+          "opacity": 1.0
+        }
+      ]
+    },
+    {
+      "id": "chart",
+      "name": "",
+      "duration": "4s",
+      "background": "#0f172a",
+      "layers": [
+        {
+          "id": "chart-title",
+          "name": "",
+          "kind": "text",
+          "text": "Satışlar",
+          "font": {
+            "family": "Figtree",
+            "weight": 900.0
+          },
+          "size": 130.0,
+          "color": "#ffffff",
+          "align": "center",
+          "line_height": 1.2,
+          "letter_spacing": 0.0,
+          "start": "0s",
+          "transform": {
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "position": [
+              540.0,
+              400.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "rotation": 0.0
+          },
+          "opacity": 1.0,
+          "effects": [
+            {
+              "type": "shader",
+              "name": "ripple",
+              "params": {
+                "strength": {
+                  "keyframes": [
+                    {
+                      "t": "0s",
+                      "v": 0.8,
+                      "ease": "easeOutCubic"
+                    },
+                    {
+                      "t": "1.2s",
+                      "v": 0
+                    }
+                  ]
+                }
+              },
+              "padding": 40
+            }
+          ],
+          "expressions": [
+            {
+              "path": "transform.position",
+              "code": "wiggle(1.2, 8)"
+            },
+            {
+              "path": "transform.rotation",
+              "code": "oscillate(0.5, 3)"
+            }
+          ]
+        },
+        {
+          "id": "chart-bar-0",
+          "name": "Çubuk 1",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              140.0,
+              311.1111111111111
+            ],
+            "radius": 20.0
+          },
+          "fill": {
+            "var": "brand.violet"
+          },
+          "start": "0s",
+          "transform": {
+            "anchor": [
+              0.5,
+              1.0
+            ],
+            "position": [
+              180.0,
+              1450.0
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0.2s",
+                  "v": [
+                    1.0,
+                    0.0
+                  ],
+                  "ease": "spring(1, 170, 14)"
+                },
+                {
+                  "t": "1s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              ]
+            },
+            "rotation": 0.0
+          },
+          "opacity": 1.0
+        },
+        {
+          "id": "chart-bar-1",
+          "name": "Çubuk 2",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              140.0,
+              560.0
+            ],
+            "radius": 20.0
+          },
+          "fill": {
+            "var": "brand.violet"
+          },
+          "start": "0s",
+          "transform": {
+            "anchor": [
+              0.5,
+              1.0
+            ],
+            "position": [
+              360.0,
+              1450.0
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0.32s",
+                  "v": [
+                    1.0,
+                    0.0
+                  ],
+                  "ease": "spring(1, 170, 14)"
+                },
+                {
+                  "t": "1.12s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              ]
+            },
+            "rotation": 0.0
+          },
+          "opacity": 1.0
+        },
+        {
+          "id": "chart-bar-2",
+          "name": "Çubuk 3",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              140.0,
+              427.7777777777778
+            ],
+            "radius": 20.0
+          },
+          "fill": {
+            "var": "brand.violet"
+          },
+          "start": "0s",
+          "transform": {
+            "anchor": [
+              0.5,
+              1.0
+            ],
+            "position": [
+              540.0,
+              1450.0
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0.44s",
+                  "v": [
+                    1.0,
+                    0.0
+                  ],
+                  "ease": "spring(1, 170, 14)"
+                },
+                {
+                  "t": "1.24s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              ]
+            },
+            "rotation": 0.0
+          },
+          "opacity": 1.0
+        },
+        {
+          "id": "chart-bar-3",
+          "name": "Çubuk 4",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              140.0,
+              700.0
+            ],
+            "radius": 20.0
+          },
+          "fill": {
+            "var": "brand.violet"
+          },
+          "start": "0s",
+          "transform": {
+            "anchor": [
+              0.5,
+              1.0
+            ],
+            "position": [
+              720.0,
+              1450.0
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0.56s",
+                  "v": [
+                    1.0,
+                    0.0
+                  ],
+                  "ease": "spring(1, 170, 14)"
+                },
+                {
+                  "t": "1.36s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              ]
+            },
+            "rotation": 0.0
+          },
+          "opacity": 1.0,
+          "effects": [
+            {
+              "type": "glow",
+              "radius": 36,
+              "intensity": 0.45,
+              "color": "#c4b5fd"
+            }
+          ]
+        },
+        {
+          "id": "chart-bar-4",
+          "name": "Çubuk 5",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              140.0,
+              513.3333333333333
+            ],
+            "radius": 20.0
+          },
+          "fill": {
+            "var": "brand.violet"
+          },
+          "start": "0s",
+          "transform": {
+            "anchor": [
+              0.5,
+              1.0
+            ],
+            "position": [
+              900.0,
+              1450.0
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0.68s",
+                  "v": [
+                    1.0,
+                    0.0
+                  ],
+                  "ease": "spring(1, 170, 14)"
+                },
+                {
+                  "t": "1.48s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              ]
+            },
+            "rotation": 0.0
+          },
+          "opacity": 1.0
+        },
+        {
+          "id": "chart-note",
+          "name": "Not",
+          "kind": "text",
+          "text": "betik + ifade + özel shader",
+          "font": {
+            "family": "Figtree",
+            "weight": 500
+          },
+          "size": 44,
+          "color": "#94a3b8",
+          "align": "center",
+          "transform": {
+            "position": [
+              540,
+              1560
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ]
+          },
+          "expressions": [
+            {
+              "path": "opacity",
+              "code": "ease(t, 1.2, 1.8, 0, 1) * (0.8 + 0.2 * Math.sin(t * 4))"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audio",
+      "name": "Ana",
+      "duration": "8s",
+      "background": "#111827",
+      "layers": [
+        {
+          "id": "audio-beat",
+          "name": "Ritim",
+          "kind": "audio",
+          "asset": "beat",
+          "trim_in": "0s",
+          "volume": {
+            "keyframes": [
+              {
+                "t": "0s",
+                "v": 0.0,
+                "ease": "easeOutQuad"
+              },
+              {
+                "t": "0.4s",
+                "v": 0.8,
+                "ease": "easeInOutSine"
+              },
+              {
+                "t": "0.6s",
+                "v": 0.8,
+                "ease": "easeInOutSine"
+              },
+              {
+                "t": "0.9s",
+                "v": 0.25
+              },
+              {
+                "t": "7.3s",
+                "v": 0.25,
+                "ease": "easeInOutSine"
+              },
+              {
+                "t": "7.6s",
+                "v": 0.8,
+                "ease": "easeInQuad"
+              },
+              {
+                "t": "8s",
+                "v": 0.0
+              }
+            ]
+          },
+          "start": "0s",
+          "transform": {
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "position": [
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "rotation": 0.0
+          },
+          "opacity": 1.0
+        },
+        {
+          "id": "audio-voice",
+          "name": "Anlatım",
+          "kind": "audio",
+          "asset": "voice",
+          "trim_in": "0s",
+          "volume": 1.0,
+          "start": "0.7s",
+          "transform": {
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "position": [
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "rotation": 0.0
+          },
+          "opacity": 1.0
+        },
+        {
+          "id": "audio-pulse",
+          "name": "Ritim halkası",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              520.0,
+              520.0
+            ]
+          },
+          "fill": "#f43f5e",
+          "start": "0s",
+          "transform": {
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "position": [
+              540.0,
+              960.0
+            ],
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "0.35s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                },
+                {
+                  "t": "0.5s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "0.85s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                },
+                {
+                  "t": "1s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "1.35s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                },
+                {
+                  "t": "1.5s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "1.85s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                },
+                {
+                  "t": "2s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "2.35s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                },
+                {
+                  "t": "2.5s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "2.85s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                },
+                {
+                  "t": "3s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "3.35s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                },
+                {
+                  "t": "3.5s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "3.85s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                },
+                {
+                  "t": "4s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "4.35s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                },
+                {
+                  "t": "4.5s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "4.85s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                },
+                {
+                  "t": "5s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "5.35s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                },
+                {
+                  "t": "5.5s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "5.85s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                },
+                {
+                  "t": "6s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "6.35s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                },
+                {
+                  "t": "6.5s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "6.85s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                },
+                {
+                  "t": "7s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "7.35s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                },
+                {
+                  "t": "7.5s",
+                  "v": [
+                    1.15,
+                    1.15
+                  ],
+                  "ease": "easeOutCubic"
+                },
+                {
+                  "t": "7.85s",
+                  "v": [
+                    1.0,
+                    1.0
+                  ],
+                  "ease": "hold"
+                }
+              ]
+            },
+            "rotation": 0.0
+          },
+          "opacity": 0.85
+        },
+        {
+          "id": "audio-title",
+          "name": "Başlık",
+          "kind": "text",
+          "text": "Ses + ritim",
+          "font": {
+            "family": "Figtree",
+            "weight": 800.0
+          },
+          "size": 110.0,
+          "color": "#f8fafc",
+          "align": "center",
+          "line_height": 1.2,
+          "letter_spacing": 0.0,
+          "animators": [
+            {
+              "unit": "char",
+              "direction": "in",
+              "delay": "0s",
+              "stagger": "0.04s",
+              "duration": "0.5s",
+              "ease": "easeOutBack",
+              "order": "forward",
+              "from": {
+                "opacity": 0.0,
+                "position": [
+                  0.0,
+                  60.0
+                ]
+              }
+            }
+          ],
+          "start": "0s",
+          "transform": {
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "position": [
+              540.0,
+              420.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "rotation": 0.0
+          },
+          "opacity": 1.0
+        },
+        {
+          "id": "audio-captions",
+          "name": "Altyazı",
+          "kind": "captions",
+          "words": [
+            {
+              "text": "Merhaba",
+              "t": "0s",
+              "d": "0.63s"
+            },
+            {
+              "text": "bu",
+              "t": "0.72s",
+              "d": "0.24s"
+            },
+            {
+              "text": "motioon",
+              "t": "0.96s",
+              "d": "0.5s"
+            },
+            {
+              "text": "ile",
+              "t": "1.46s",
+              "d": "0.25s"
+            },
+            {
+              "text": "hazırlanan",
+              "t": "1.71s",
+              "d": "0.69s"
+            },
+            {
+              "text": "bir",
+              "t": "2.4s",
+              "d": "0.21s"
+            },
+            {
+              "text": "tanıtım",
+              "t": "2.61s",
+              "d": "0.51s"
+            },
+            {
+              "text": "videosu",
+              "t": "3.12s",
+              "d": "0.63s"
+            },
+            {
+              "text": "yeni",
+              "t": "3.84s",
+              "d": "0.39s"
+            },
+            {
+              "text": "karamelli",
+              "t": "4.23s",
+              "d": "0.66s"
+            },
+            {
+              "text": "soğuk",
+              "t": "4.89s",
+              "d": "0.45s"
+            },
+            {
+              "text": "kahvemizi",
+              "t": "5.34s",
+              "d": "0.63s"
+            },
+            {
+              "text": "hemen",
+              "t": "5.97s",
+              "d": "0.39s"
+            },
+            {
+              "text": "deneyin",
+              "t": "6.36s",
+              "d": "0.54s"
+            }
+          ],
+          "style": "pop",
+          "font": {
+            "family": "Figtree",
+            "weight": 800.0
+          },
+          "size": 81.0,
+          "color": "#ffffff",
+          "highlight": "#ffd91a",
+          "stroke": {
+            "color": "#000000",
+            "width": 7.0
+          },
+          "max_words": 3,
+          "max_width": 864.0,
+          "align": "center",
+          "line_height": 1.15,
+          "language": "tr-TR",
+          "start": "0.7s",
+          "duration": "7.3s",
+          "transform": {
+            "anchor": [
+              0.5,
+              1.0
+            ],
+            "position": [
+              0.0,
+              -49.0
+            ],
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "rotation": 0.0
+          },
+          "opacity": 1.0,
+          "layout": {
+            "h": "center",
+            "v": "bottom",
+            "area": "safe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "Ana",
+      "duration": "4s",
+      "background": "#0f172a",
+      "layers": [
+        {
+          "id": "media-clip",
+          "name": "Video klip",
+          "kind": "video",
+          "asset": "clip",
+          "trim_in": "0s",
+          "start": "0s",
+          "transform": {
+            "position": [
+              300,
+              1000
+            ],
+            "scale": [
+              1.6,
+              1.6
+            ],
+            "rotation": -4
+          },
+          "opacity": 1.0,
+          "loop": true
+        },
+        {
+          "id": "media-poster",
+          "name": "Afiş",
+          "kind": "image",
+          "asset": "poster",
+          "start": "0s",
+          "transform": {
+            "position": [
+              790,
+              1000
+            ],
+            "rotation": 5,
+            "scale": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": [
+                    1.45,
+                    1.45
+                  ],
+                  "ease": "easeInOutSine"
+                },
+                {
+                  "t": "4s",
+                  "v": [
+                    1.65,
+                    1.65
+                  ]
+                }
+              ]
+            }
+          },
+          "opacity": {
+            "keyframes": [
+              {
+                "t": "0.3s",
+                "v": 0,
+                "ease": "easeOutQuad"
+              },
+              {
+                "t": "0.9s",
+                "v": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "media-title",
+          "name": "Başlık",
+          "kind": "text",
+          "text": "Görsel + video",
+          "font": {
+            "family": "Figtree",
+            "weight": 800
+          },
+          "size": 96,
+          "color": "#f8fafc",
+          "align": "center",
+          "transform": {
+            "position": [
+              540,
+              330
+            ]
+          },
+          "animators": [
+            {
+              "unit": "word",
+              "stagger": "120ms",
+              "duration": "600ms",
+              "ease": "easeOutCubic",
+              "from": {
+                "opacity": 0,
+                "position": [
+                  0,
+                  40
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes",
+      "name": "Şekiller",
+      "duration": "2s",
+      "background": "#0f172a",
+      "layers": [
+        {
+          "id": "sq",
+          "name": "Squircle",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              260,
+              260
+            ],
+            "corners": {
+              "top_left": 90,
+              "top_right": 20,
+              "bottom_right": 90,
+              "bottom_left": 20
+            },
+            "smoothing": 0.6
+          },
+          "transform": {
+            "position": [
+              190,
+              300
+            ]
+          },
+          "fills": [
+            {
+              "type": "linear",
+              "start": [
+                0,
+                0
+              ],
+              "end": [
+                1,
+                1
+              ],
+              "stops": [
+                {
+                  "position": 0.0,
+                  "color": "#f472b6"
+                },
+                {
+                  "position": 1.0,
+                  "color": "#7c3aed"
+                }
+              ]
+            }
+          ],
+          "strokes": [
+            "#ffffff"
+          ],
+          "stroke": {
+            "width": 8,
+            "align": "inside"
+          }
+        },
+        {
+          "id": "arc",
+          "name": "Yay",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              260,
+              260
+            ],
+            "start": -90,
+            "end": 180,
+            "inner": 0.55
+          },
+          "transform": {
+            "position": [
+              540,
+              300
+            ]
+          },
+          "fills": [
+            {
+              "type": "radial",
+              "stops": [
+                {
+                  "position": 0.0,
+                  "color": "#fde047"
+                },
+                {
+                  "position": 1.0,
+                  "color": "#f97316"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hex",
+          "name": "Altıgen",
+          "kind": "shape",
+          "shape": {
+            "type": "polygon",
+            "size": [
+              260,
+              240
+            ],
+            "sides": 6,
+            "radius": 24
+          },
+          "transform": {
+            "position": [
+              890,
+              300
+            ]
+          },
+          "fills": [
+            {
+              "type": "angular",
+              "angle": 0,
+              "stops": [
+                {
+                  "position": 0.0,
+                  "color": "#22d3ee"
+                },
+                {
+                  "position": 0.5,
+                  "color": "#a78bfa"
+                },
+                {
+                  "position": 1.0,
+                  "color": "#22d3ee"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "star",
+          "name": "Yıldız",
+          "kind": "shape",
+          "shape": {
+            "type": "star",
+            "size": [
+              260,
+              260
+            ],
+            "points": 5,
+            "inner": 0.45,
+            "radius": 8
+          },
+          "transform": {
+            "position": [
+              190,
+              700
+            ]
+          },
+          "fills": [
+            "#facc15"
+          ],
+          "strokes": [
+            "#f8fafc"
+          ],
+          "stroke": {
+            "width": 6,
+            "align": "outside",
+            "join": "round"
+          }
+        },
+        {
+          "id": "dash",
+          "name": "Kesik",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              260,
+              200
+            ],
+            "radius": 28
+          },
+          "transform": {
+            "position": [
+              540,
+              700
+            ]
+          },
+          "strokes": [
+            "#34d399"
+          ],
+          "stroke": {
+            "width": 10,
+            "dash": [
+              28,
+              16
+            ],
+            "start_cap": "round",
+            "dash_offset": {
+              "keyframes": [
+                {
+                  "t": "0s",
+                  "v": 0
+                },
+                {
+                  "t": "2s",
+                  "v": 66
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "sides",
+          "name": "Kenarlar",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              240,
+              200
+            ],
+            "radius": 24
+          },
+          "transform": {
+            "position": [
+              890,
+              700
+            ]
+          },
+          "fills": [
+            "#1e293b"
+          ],
+          "strokes": [
+            "#f472b6"
+          ],
+          "stroke": {
+            "sides": {
+              "top": 4,
+              "right": 12,
+              "bottom": 24,
+              "left": 8
+            },
+            "align": "inside"
+          }
+        },
+        {
+          "id": "arrow",
+          "name": "Ok",
+          "kind": "shape",
+          "shape": {
+            "type": "path",
+            "points": [
+              {
+                "position": [
+                  0,
+                  120
+                ]
+              },
+              {
+                "position": [
+                  260,
+                  0
+                ]
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              190,
+              1100
+            ]
+          },
+          "strokes": [
+            "#ffffff"
+          ],
+          "stroke": {
+            "width": 8,
+            "start_cap": "circle_arrow",
+            "end_cap": "triangle_arrow"
+          }
+        },
+        {
+          "id": "curve",
+          "name": "Eğri",
+          "kind": "shape",
+          "shape": {
+            "type": "path",
+            "points": [
+              {
+                "position": [
+                  0,
+                  140
+                ]
+              },
+              {
+                "position": [
+                  130,
+                  40
+                ],
+                "handle_in": [
+                  -80,
+                  0
+                ],
+                "handle_out": [
+                  80,
+                  0
+                ],
+                "mirroring": "angle_and_length"
+              },
+              {
+                "position": [
+                  260,
+                  140
+                ]
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              540,
+              1100
+            ]
+          },
+          "strokes": [
+            "#38bdf8"
+          ],
+          "stroke": {
+            "width": 8,
+            "start_cap": "diamond_arrow",
+            "end_cap": "line_arrow",
+            "join": "round"
+          }
+        },
+        {
+          "id": "brush",
+          "name": "Değişken kalınlık",
+          "kind": "shape",
+          "shape": {
+            "type": "path",
+            "points": [
+              {
+                "position": [
+                  0,
+                  120
+                ]
+              },
+              {
+                "position": [
+                  120,
+                  0
+                ],
+                "handle_in": [
+                  -60,
+                  40
+                ],
+                "handle_out": [
+                  60,
+                  -40
+                ]
+              },
+              {
+                "position": [
+                  260,
+                  60
+                ]
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              890,
+              1100
+            ]
+          },
+          "strokes": [
+            "#fb7185"
+          ],
+          "stroke": {
+            "width": 36,
+            "width_profile": "eye"
+          }
+        },
+        {
+          "id": "tri",
+          "name": "Yuvarlak üçgen",
+          "kind": "shape",
+          "shape": {
+            "type": "path",
+            "closed": true,
+            "points": [
+              {
+                "position": [
+                  130,
+                  0
+                ],
+                "radius": 30
+              },
+              {
+                "position": [
+                  260,
+                  230
+                ],
+                "radius": 30
+              },
+              {
+                "position": [
+                  0,
+                  230
+                ],
+                "radius": 30
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              190,
+              1500
+            ]
+          },
+          "fills": [
+            "#a3e635"
+          ],
+          "strokes": [
+            "#0f172a"
+          ],
+          "stroke": {
+            "width": 6,
+            "align": "center",
+            "start_cap": "reversed_triangle"
+          }
+        },
+        {
+          "id": "dia",
+          "name": "Elmas degrade",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              260,
+              260
+            ]
+          },
+          "transform": {
+            "position": [
+              540,
+              1500
+            ]
+          },
+          "fills": [
+            {
+              "type": "diamond",
+              "stops": [
+                {
+                  "position": 0.0,
+                  "color": "#ffffff"
+                },
+                {
+                  "position": 1.0,
+                  "color": "#2563eb"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "multi",
+          "name": "Çok boya",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              260,
+              200
+            ]
+          },
+          "transform": {
+            "position": [
+              890,
+              1500
+            ]
+          },
+          "fills": [
+            "#7c3aed",
+            {
+              "type": "linear",
+              "start": [
+                0.5,
+                0
+              ],
+              "end": [
+                0.5,
+                1
+              ],
+              "stops": [
+                {
+                  "position": 0.0,
+                  "color": "#00000000"
+                },
+                {
+                  "position": 1.0,
+                  "color": "#000000"
+                }
+              ],
+              "opacity": 0.6
+            },
+            {
+              "type": "solid",
+              "color": "#ff0000",
+              "visible": false
+            }
+          ],
+          "strokes": [
+            "#fbbf24"
+          ],
+          "stroke": {
+            "width": 10,
+            "align": "outside",
+            "dash": [
+              2,
+              14
+            ],
+            "start_cap": "round"
+          }
+        }
+      ]
+    },
+    {
+      "id": "textfx",
+      "name": "Text fills and strokes",
+      "duration": "2s",
+      "background": "#1e293b",
+      "layers": [
+        {
+          "id": "tx-out",
+          "name": "Outside stroke",
+          "kind": "text",
+          "text": "OUTSIDE",
+          "size": 150,
+          "font": {
+            "family": "Figtree",
+            "weight": 800
+          },
+          "align": "center",
+          "transform": {
+            "position": [
+              540,
+              280
+            ]
+          },
+          "fills": [
+            {
+              "type": "linear",
+              "start": [
+                0.5,
+                0
+              ],
+              "end": [
+                0.5,
+                1
+              ],
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#fde047"
+                },
+                {
+                  "position": 1,
+                  "color": "#f97316"
+                }
+              ]
+            }
+          ],
+          "strokes": [
+            "#111111"
+          ],
+          "stroke": {
+            "width": 12
+          }
+        },
+        {
+          "id": "tx-center",
+          "name": "Center stroke",
+          "kind": "text",
+          "text": "CENTER",
+          "size": 150,
+          "font": {
+            "family": "Figtree",
+            "weight": 800
+          },
+          "align": "center",
+          "transform": {
+            "position": [
+              540,
+              530
+            ]
+          },
+          "fills": [
+            {
+              "type": "radial",
+              "center": [
+                0.5,
+                0.5
+              ],
+              "radius": [
+                0.6,
+                0.9
+              ],
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#f0abfc"
+                },
+                {
+                  "position": 1,
+                  "color": "#7c3aed"
+                }
+              ]
+            }
+          ],
+          "strokes": [
+            "#ffffff"
+          ],
+          "stroke": {
+            "width": 6,
+            "align": "center"
+          }
+        },
+        {
+          "id": "tx-in",
+          "name": "Inside stroke",
+          "kind": "text",
+          "text": "INSIDE",
+          "size": 150,
+          "font": {
+            "family": "Figtree",
+            "weight": 800
+          },
+          "align": "center",
+          "transform": {
+            "position": [
+              540,
+              780
+            ]
+          },
+          "fills": [
+            "#22d3ee"
+          ],
+          "strokes": [
+            "#0f172a"
+          ],
+          "stroke": {
+            "width": 8,
+            "align": "inside"
+          }
+        },
+        {
+          "id": "tx-outline",
+          "name": "Outline only",
+          "kind": "text",
+          "text": "OUTLINE",
+          "size": 150,
+          "font": {
+            "family": "Figtree",
+            "weight": 800
+          },
+          "align": "center",
+          "transform": {
+            "position": [
+              540,
+              1030
+            ]
+          },
+          "fills": [],
+          "strokes": [
+            "#ffffff"
+          ],
+          "stroke": {
+            "width": 4,
+            "align": "center"
+          }
+        },
+        {
+          "id": "tx-bevel",
+          "name": "Bevel join",
+          "kind": "text",
+          "text": "BEVEL",
+          "size": 150,
+          "font": {
+            "family": "Figtree",
+            "weight": 800
+          },
+          "align": "center",
+          "transform": {
+            "position": [
+              540,
+              1280
+            ]
+          },
+          "fills": [
+            "#ffffff"
+          ],
+          "strokes": [
+            "#ef4444"
+          ],
+          "stroke": {
+            "width": 14,
+            "join": "bevel"
+          }
+        },
+        {
+          "id": "tx-anim",
+          "name": "Animated gradient",
+          "kind": "text",
+          "text": "Pop by word",
+          "size": 120,
+          "font": {
+            "family": "Figtree",
+            "weight": 800
+          },
+          "align": "center",
+          "transform": {
+            "position": [
+              540,
+              1560
+            ]
+          },
+          "letter_spacing": -6,
+          "fills": [
+            {
+              "type": "linear",
+              "start": [
+                0.5,
+                0
+              ],
+              "end": [
+                0.5,
+                1
+              ],
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#fde047"
+                },
+                {
+                  "position": 1,
+                  "color": "#f97316"
+                }
+              ]
+            }
+          ],
+          "strokes": [
+            "#111111"
+          ],
+          "stroke": {
+            "width": 10
+          },
+          "animators": [
+            {
+              "unit": "word",
+              "stagger": "150ms",
+              "duration": "600ms",
+              "ease": "easeOutCubic",
+              "from": {
+                "opacity": 0,
+                "position": [
+                  0,
+                  60
+                ],
+                "scale": 0.6
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "masks",
+      "name": "Masks",
+      "duration": "1s",
+      "background": "#0f172a",
+      "layers": [
+        {
+          "id": "stripe-a",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              1080,
+              180
+            ]
+          },
+          "transform": {
+            "position": [
+              540,
+              1820
+            ]
+          },
+          "fills": [
+            "#22d3ee"
+          ]
+        },
+        {
+          "id": "stripe-b",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              540,
+              180
+            ]
+          },
+          "transform": {
+            "position": [
+              270,
+              1820
+            ]
+          },
+          "fills": [
+            "#f97316"
+          ]
+        },
+        {
+          "id": "blend-hue",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              150,
+              150
+            ]
+          },
+          "transform": {
+            "position": [
+              140,
+              1820
+            ]
+          },
+          "fills": [
+            "#7c3aed"
+          ],
+          "blend": "hue"
+        },
+        {
+          "id": "blend-sat",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              150,
+              150
+            ]
+          },
+          "transform": {
+            "position": [
+              400,
+              1820
+            ]
+          },
+          "fills": [
+            "#9ca3af"
+          ],
+          "blend": "saturation"
+        },
+        {
+          "id": "blend-color",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              150,
+              150
+            ]
+          },
+          "transform": {
+            "position": [
+              660,
+              1820
+            ]
+          },
+          "fills": [
+            "#ef4444"
+          ],
+          "blend": "color"
+        },
+        {
+          "id": "blend-lum",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              150,
+              150
+            ]
+          },
+          "transform": {
+            "position": [
+              920,
+              1820
+            ]
+          },
+          "fills": [
+            "#ffffff"
+          ],
+          "blend": "luminosity"
+        },
+        {
+          "id": "mask-card",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              420,
+              420
+            ]
+          },
+          "transform": {
+            "position": [
+              790,
+              1250
+            ]
+          },
+          "fills": [
+            "#1e293b"
+          ]
+        },
+        {
+          "id": "card-hole",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              300,
+              300
+            ]
+          },
+          "transform": {
+            "position": [
+              210,
+              210
+            ]
+          },
+          "fills": [
+            "#ffffff"
+          ],
+          "mask": "alpha",
+          "parent": "mask-card"
+        },
+        {
+          "id": "card-photo",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              420,
+              420
+            ]
+          },
+          "transform": {
+            "position": [
+              210,
+              210
+            ]
+          },
+          "fills": [
+            {
+              "type": "linear",
+              "start": [
+                0,
+                0
+              ],
+              "end": [
+                1,
+                1
+              ],
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#06b6d4"
+                },
+                {
+                  "position": 1,
+                  "color": "#ec4899"
+                }
+              ]
+            }
+          ],
+          "parent": "mask-card"
+        },
+        {
+          "id": "word",
+          "kind": "text",
+          "text": "MASK",
+          "font": {
+            "family": "Figtree",
+            "weight": 800
+          },
+          "size": 300,
+          "color": "#ffffff",
+          "align": "center",
+          "transform": {
+            "position": [
+              540,
+              230
+            ]
+          },
+          "mask": "alpha"
+        },
+        {
+          "id": "word-fill",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              1080,
+              400
+            ]
+          },
+          "transform": {
+            "position": [
+              540,
+              230
+            ]
+          },
+          "fills": [
+            {
+              "type": "linear",
+              "start": [
+                0,
+                0
+              ],
+              "end": [
+                1,
+                0
+              ],
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#f472b6"
+                },
+                {
+                  "position": 1,
+                  "color": "#facc15"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "disc",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              420,
+              420
+            ]
+          },
+          "transform": {
+            "position": [
+              290,
+              700
+            ]
+          },
+          "fills": [
+            "#ffffff80"
+          ],
+          "mask": "vector"
+        },
+        {
+          "id": "disc-a",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              420,
+              210
+            ]
+          },
+          "transform": {
+            "position": [
+              290,
+              595
+            ]
+          },
+          "fills": [
+            "#22c55e"
+          ]
+        },
+        {
+          "id": "disc-b",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              420,
+              210
+            ]
+          },
+          "transform": {
+            "position": [
+              290,
+              805
+            ]
+          },
+          "fills": [
+            "#3b82f6"
+          ]
+        },
+        {
+          "id": "fade",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              420,
+              420
+            ]
+          },
+          "transform": {
+            "position": [
+              790,
+              700
+            ]
+          },
+          "fills": [
+            {
+              "type": "linear",
+              "start": [
+                0,
+                0
+              ],
+              "end": [
+                1,
+                0
+              ],
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#000000"
+                },
+                {
+                  "position": 1,
+                  "color": "#ffffff"
+                }
+              ]
+            }
+          ],
+          "mask": "luminance"
+        },
+        {
+          "id": "fade-fill",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              420,
+              420
+            ]
+          },
+          "transform": {
+            "position": [
+              790,
+              700
+            ]
+          },
+          "fills": [
+            "#f97316"
+          ]
+        },
+        {
+          "id": "soft",
+          "kind": "shape",
+          "shape": {
+            "type": "ellipse",
+            "size": [
+              360,
+              360
+            ]
+          },
+          "transform": {
+            "position": [
+              290,
+              1250
+            ]
+          },
+          "fills": [
+            "#ffffff"
+          ],
+          "mask": "alpha",
+          "effects": [
+            {
+              "type": "blur",
+              "radius": 40
+            }
+          ]
+        },
+        {
+          "id": "soft-fill",
+          "kind": "shape",
+          "shape": {
+            "type": "rect",
+            "size": [
+              500,
+              500
+            ]
+          },
+          "transform": {
+            "position": [
+              290,
+              1250
+            ]
+          },
+          "fills": [
+            "#a855f7"
+          ]
+        }
+      ]
+    }
+  ]
+}
