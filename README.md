@@ -6,6 +6,8 @@ a video; an agent (Claude Code, Codex, or any MCP client) writes the storyboard,
 edit, looks at its own frames and fixes what it sees; you watch it being made, change
 anything in the editor, and export each format (9:16, 16:9, 1:1, …).
 
+![A finished video on the Preview page: the 9:16 format playing under the platform's UI, the storyboard's scenes under the player, Download, and the checks the production ran](docs/screenshots/preview.webp)
+
 > [!WARNING]
 > **motioon is experimental.** It is a work in progress shared as it is being built, not a
 > finished product:
@@ -36,6 +38,11 @@ what is next, [ROADMAP.md](ROADMAP.md); for the rules of the repository,
 - **Media analysis on the Mac**: beats, captions from speech (on device), subject lift,
   reframing by tracking the subject, silence cutting, loudness.
 - **Export**: H.264, HEVC or ProRes 4444 with transparency, every format at once.
+
+![A workspace's design system, drafted from the company's website: the brand board, logo, colors, type roles, sound, motion, captions and the guidelines the agent reads before every storyboard](docs/screenshots/design-system.webp)
+
+*A workspace's design system: every project in it follows it, and the agent reads it before
+it writes a storyboard.*
 
 ## Build and run locally
 
