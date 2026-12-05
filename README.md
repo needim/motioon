@@ -6,6 +6,11 @@ a video; an agent (Claude Code, Codex, or any MCP client) writes the storyboard,
 edit, looks at its own frames and fixes what it sees; you watch it being made, change
 anything in the editor, and export each format (9:16, 16:9, 1:1, …).
 
+https://github.com/user-attachments/assets/a0cc14bd-b3d8-40d0-84e0-898e75fbb6ec
+
+*This announcement was made in motioon itself: a Claude agent built it from a storyboard
+through the MCP server.*
+
 ![A finished video on the Preview page: the 9:16 format playing under the platform's UI, the storyboard's scenes under the player, Download, and the checks the production ran](docs/screenshots/preview.webp)
 
 > [!WARNING]
