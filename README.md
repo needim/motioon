@@ -37,34 +37,84 @@ what is next, [ROADMAP.md](ROADMAP.md); for the rules of the repository,
   reframing by tracking the subject, silence cutting, loudness.
 - **Export**: H.264, HEVC or ProRes 4444 with transparency, every format at once.
 
-## Requirements
+## Build and run locally
 
-- Apple Silicon Mac, macOS 26+
-- Rust (the version is pinned by `rust-toolchain.toml`)
-- Xcode (its Swift compiler builds the SpeechAnalyzer program for captions) and the Metal
-  Toolchain:
+There is no prebuilt app: you build motioon from source with Cargo and run it from the
+terminal.
+
+### 1. Requirements
+
+- An **Apple Silicon Mac on macOS 26 or later**. motioon uses Metal, AVFoundation, Vision and
+  Speech, so it does not build on Linux or Windows.
+- **Xcode** (the full app from the App Store, not only the Command Line Tools), opened once so
+  it finishes installing. The editor's GPU shaders need its Metal compiler, and its Swift
+  compiler builds the on-device speech program for captions.
+- The **Metal Toolchain**, a separate Xcode download:
   ```bash
   xcodebuild -downloadComponent MetalToolchain
   ```
-- For the assistant inside the editor: Node.js ≥ 22 and the `claude` and/or `codex` CLI,
-  signed in (see [The assistant inside the editor](#the-assistant-inside-the-editor-claude--codex)).
+- **Rust**, through [rustup](https://rustup.rs). The repository pins the `stable` channel with
+  `rustfmt` and `clippy` (`rust-toolchain.toml`), so rustup fetches the right toolchain on the
+  first build:
+  ```bash
+  curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+  ```
+- Optional, for the assistant inside the editor: Node.js ≥ 22 and the `claude` and/or `codex`
+  CLI, signed in (see [The assistant inside the editor](#the-assistant-inside-the-editor-claude--codex)).
 
-## Quick start
+If `xcode-select -p` prints `/Library/Developer/CommandLineTools`, point it at Xcode:
 
 ```bash
-git clone https://github.com/needim/motioon.git && cd motioon
+sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
+```
 
+### 2. Get the code and build
+
+```bash
+git clone https://github.com/needim/motioon.git
+cd motioon
+cargo build --release -p motioon-editor -p motioon-cli
+```
+
+Always build with `--release`: a debug build is too slow to play video. The first build
+compiles every dependency and takes several minutes; later builds only recompile what
+changed. The binaries land in `target/release/` (`motioon-editor` and the `motioon` command
+line).
+
+### 3. Run the editor
+
+```bash
 # The start screen: workspaces and their pages (projects, design system, media, components,
-# skills, the app library)
+# skills, the app library). Make a workspace and a project from there.
 cargo run --release -p motioon-editor
 
-# Or the editor on a copy of the test project (canvas, inspector, timeline, MCP server)
+# Or open the editor straight on a project: a copy of the test project, which has every feature
 mkdir -p ~/motioon-projects && cp -R tests/fixtures/full.motioon ~/motioon-projects/demo.motioon
 cargo run --release -p motioon-editor -- ~/motioon-projects/demo.motioon
 ```
 
-The first build takes a while. To add an image, video or audio file in the editor, drag it
-onto the window.
+`cargo run` builds first when the code changed, so it is also how you run after pulling.
+To add an image, video or audio file in the editor, drag it onto the window.
+
+The editor starts itself a second time so that macOS asks for privacy permissions (such as
+speech recognition, for captions) in its own name, not your terminal's: allow them when asked. Closing the window quits both processes. The app keeps its settings, its
+caches and the connections you make in `~/Library/Application Support/motioon`.
+
+### 4. Connect an agent
+
+Open a project and use **Connect to Claude Code** in the toolbar, or the **Assistant** tab in
+the right panel: see [Using it with AI (MCP)](#using-it-with-ai-mcp) below.
+
+### Troubleshooting
+
+- **The build fails in `gpui` with an error about `metal` or the Metal Toolchain**: run
+  `xcodebuild -downloadComponent MetalToolchain`, and check that `xcode-select -p` points at
+  Xcode, not the Command Line Tools.
+- **`warning: the SpeechAnalyzer program could not be compiled`**: Swift was not found. The
+  build still succeeds; captions then use the older speech recognizer. Install Xcode and
+  select it with `xcode-select` to get the newer one.
+- **Captions come out empty**: allow speech recognition for motioon in System Settings ▸
+  Privacy & Security, and run with `MOTIOON_DEBUG_SPEECH=1` to see what recognition tried.
 
 ## Using it with AI (MCP)
 
